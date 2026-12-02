@@ -20,6 +20,8 @@ src/
       envelopes/route.ts               ← List/search envelopes (eSignature)
       envelope/route.ts                ← Cotação H1: Doc Gen template → docGenFormFields → send + recipient view
       whatsapp/route.ts                ← C4: POST envelope delivered by WhatsApp, GET status
+      adesao/route.ts                  ← V5: Termo de Adesão (anchors or clause template, channels, SMS Auth, apiCalls)
+      brands/route.ts                  ← V5: list Icatu/Fontara Seguros brands, proxy logo
       webforms/instance/route.ts       ← Create Web Form instance
       signing-view/route.ts            ← Embedded Focused View signing
       agreements/route.ts              ← Navigator search + AI insights
@@ -35,12 +37,15 @@ src/
       acompanhamento/page.tsx          ← Journey status tracker
       contratos/page.tsx               ← Agreement search
     demo/page.tsx                      ← Public demo showcase
+    adesao/page.tsx                    ← V5: Termo de Adesão + partner branding (Icatu use case)
   lib/docusign/
     auth.ts                            ← JWT (cached, 5-min refresh margin), ConsentRequiredError
     maestro.ts                         ← Workflow Builder API
     webforms.ts                        ← Web Forms instance creation + render
     esign.ts                           ← eSignature: recipient view, cotação Doc Gen, WhatsApp
     navigator.ts                       ← Navigator/Agreement Manager queries
+    adesao.ts                          ← V5 envelope builder (brandId, anchors, docGen, delivery, SMS auth / IDV)
+    brands.ts                          ← Brands list + logo
     demo-data.ts                       ← Mock responses when env vars missing
   lib/
     journeys.ts                        ← Journey catalog (slug, POP code, workflow IDs, modes)
@@ -48,6 +53,7 @@ src/
     br.ts                              ← Brazilian helpers (CPF/CNPJ formatting)
     crm.ts                             ← CPF/CNPJ → party name (Navigator AI doesn't extract documents)
     embedMode.ts                       ← Focused View / Clássica preference (localStorage)
+    adesao/{types,termoSistema}.ts     ← V5 shared types/rules + sample "system" .docx with anchors (jszip fill)
   components/
     Navbar, Hero, Seguros, ComoFunciona, Diferenciais, Depoimentos, Footer
     CotacaoForm                        ← Home quotation (H1) → Doc Gen proposal + embedded signing
@@ -147,3 +153,14 @@ npm run lint     # Uses .eslintrc.json (next/core-web-vitals)
 - `netlify.toml` configured for Next.js (via `@netlify/plugin-nextjs`)
 - Set env vars in Netlify Dashboard → Site Settings → Environment Variables
 - No manual serverless functions needed (next/api routes auto-deployed)
+
+## graphify
+
+This project has a knowledge graph at graphify-out/ with god nodes, community structure, and cross-file relationships.
+
+Rules:
+- When graphify-out/graph.json exists, run `graphify query "<question>"` before your first grep, search or source-file read for a codebase question, and put this rule in every subagent prompt that explores code. Read raw files only for lines the graph or an earlier read already located. Use `graphify path "<A>" "<B>"` for relationships and `graphify explain "<concept>"` for focused concepts. When the answer is under a Markdown heading, `graphify section "<heading>"` prints that section's text, so the .md need not be opened. These return a scoped subgraph, usually much smaller than GRAPH_REPORT.md or raw grep output.
+- If graphify-out/wiki/index.md exists, use it for broad navigation instead of raw source browsing.
+- Read graphify-out/GRAPH_REPORT.md only for broad architecture review or when query/path/explain do not surface enough context.
+- After modifying code, run `graphify update .` to keep the graph current (AST-only, no API cost).
+- A committed graphify-out/graph.json is rewritten whole on every build, so a large diff to it in a pull request is expected. Do not flag it as churn or suggest skipping the graph rebuild or its hooks.

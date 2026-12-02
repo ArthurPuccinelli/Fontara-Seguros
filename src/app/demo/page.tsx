@@ -76,6 +76,15 @@ const steps = [
     cta: 'Abrir (Portal do Canal)',
   },
   {
+    code: 'V5',
+    title: 'Termo de Adesão com a marca do parceiro',
+    dor: 'Cada parceiro quer a própria marca, e o documento vem pronto de um sistema legado, sem campos de assinatura.',
+    mostrar: 'Escolha da brand (Icatu ou Fontara Seguros) por API, upload do documento do sistema (PDF ou .docx) com assinatura por âncora ou modelo DocuSign com cláusulas variáveis, envio por e-mail, SMS ou WhatsApp, SMS Auth ou IDV e o payload de cada chamada.',
+    produto: 'eSignature (Brands, anchor tabs, SMS/WhatsApp, Phone Auth) + Modelos de documentos',
+    href: '/adesao',
+    cta: 'Abrir Termo de Adesão',
+  },
+  {
     code: 'D2',
     title: 'Perguntar em linguagem natural (Docusign MCP / WhatsApp)',
     dor: 'Para saber algo de um contrato é preciso abrir sistemas e filtrar telas.',

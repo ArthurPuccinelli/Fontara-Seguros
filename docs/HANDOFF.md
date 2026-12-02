@@ -2,13 +2,17 @@
 
 > Leia este arquivo primeiro ao retomar o projeto. Depois leia, nesta ordem:
 > 1. Playbook DocuSign compartilhado (skill `docusign-demo-playbook`, clone de https://github.com/ArthurPuccinelli/docusign-demo-playbook em `~/.claude/skills/`): conhecimento reutilizável. Os hooks fazem `git pull` e injetam o índice no início da sessão; aprendizados viram PR via `scripts/contribute.sh`. Instalação: [`DEMO-PLAYBOOK.md`](DEMO-PLAYBOOK.md).
-> 2. [`demos/caixa-vida-previdencia.md`](demos/caixa-vida-previdencia.md): roteiro e IDs do cliente.
+> 2. Casos de uso (roteiro e IDs de cada um):
+>    - [`demos/caixa-vida-previdencia.md`](demos/caixa-vida-previdencia.md): POPs (formulários manuais);
+>    - [`demos/icatu-adesao-branding.md`](demos/icatu-adesao-branding.md): Termo de Adesão, âncoras, cláusulas e branding por parceiro.
 > 3. [`../public/demo-map.html`](../public/demo-map.html): mapa da demo para o apresentador, publicado em `/demo-map`.
 >
-> Última atualização: **17/11/2026**.
+> Última atualização: **02/12/2026**.
 
 ## 1. O que é
-Portal fictício **Fontara Seguros** (Next.js 14 + Tailwind, Netlify) que demonstra **DocuSign IAM** para a **Caixa Vida e Previdência**. A dor do cliente é "zerar os POPs" (formulários manuais).
+**Fontara Seguros** é uma seguradora fictícia: um portal (Next.js 14 + Tailwind, Netlify) que serve de **vitrine de demos DocuSign IAM**. O projeto é o Fontara, não um cliente. Casos de uso de mercado inspiram as demos:
+- **Caixa Vida e Previdência:** "zerar os POPs" (formulários manuais). Demos H1–V4.
+- **Icatu:** Termo de Adesão com documento do sistema (âncoras), cláusulas variáveis e branding por parceiro. Demo V5, página `/adesao`.
 
 - **Público:** https://fontaraseguros.netlify.app
 - **Mapa da demo:** https://fontaraseguros.netlify.app/demo-map
@@ -47,6 +51,7 @@ Portal fictício **Fontara Seguros** (Next.js 14 + Tailwind, Netlify) que demons
 | V2 | Canal → mesma jornada → Experiência embarcada | Igual à H2 | Workflow `0359ae48` |
 | V3 | Canal → Acompanhamento | Instâncias de workflow e envelopes (refresh a cada 15 s) | Maestro + eSignature |
 | V4 | Canal → Contratos | Busca Navigator por CPF/CNPJ e vencimento (14 contratos legados) | Agreement Manager |
+| V5 | Canal → Termo de Adesão (página `/adesao`) | Brand escolhida por API (Icatu / Fontara Seguros) → documento do sistema com **âncoras** (upload de PDF/.docx ou exemplo .docx) **ou** modelo de documento com **cláusulas** → embarcado / e-mail / SMS / WhatsApp / e-mail + aviso → **SMS Auth ou IDV** → status; ícone `{ }` mostra o payload | Brands `91a565bd` / `d7892dc7`; modelo de documento `6b2b5927`, modelo de envelope `4555f2f2` |
 | D1, D2 | Fora do portal | Console DocuSign; Claude + Docusign MCP | — |
 
 **Modelos de documentos** (biblioteca Doc Gen) aparecem em **H2, V2 e C5**. Em H2 e V2:
@@ -63,13 +68,16 @@ Portal fictício **Fontara Seguros** (Next.js 14 + Tailwind, Netlify) que demons
   - `buildCotacaoFields` (coberturas e prêmio por produto);
   - `createWhatsAppProposal` / `getWhatsAppStatus` (C4);
   - `createBeneficiariosEnvelope` (C5: campos por label + tabela dinâmica `TableRow`).
+- `src/lib/docusign/adesao.ts` (V5): `createAdesaoEnvelope` (âncoras ou modelo, canal, SMS Auth/IDV, `apiCalls` para a gaveta `{ }`), `getAdesaoStatus`. `ADESAO_MODELO_TEMPLATE_ID` vazio = variação "modelo" indisponível.
+- `src/lib/docusign/brands.ts`: lista as brands Icatu/Fontara Seguros e serve o logo. Elas são criadas por `scripts/ensure-brands.mjs`.
+- `src/lib/adesao/`: `types.ts` (canais, autenticação, âncoras, cláusulas) e `termoSistema.ts` (preenche o .docx "do sistema" com jszip; o .docx vem de `docs/demos/assets/build_termo_sistema.py`, embutido em `termoSistemaDocx.ts`).
 - `src/lib/docusign/{maestro,webforms,navigator,demo-data}.ts`.
 - `src/lib/crm.ts`: mapa CPF/CNPJ → nome. A IA do Navigator não extrai documento.
 - `src/lib/journeys.ts`: catálogo de POPs. Novo POP = nova entrada.
 - `src/lib/embedMode.ts`: preferência Focused View/Clássica no localStorage.
-- **Rotas** (`src/app/api/docusign/`): `maestro`, `maestro/instances`, `webforms/instance`, `signing-view`, `envelope` (H1), `envelopes`, `agreements`, `whatsapp` (POST envia, GET status), `beneficiarios` (C5), `consent`.
+- **Rotas** (`src/app/api/docusign/`): `maestro`, `maestro/instances`, `webforms/instance`, `signing-view`, `envelope` (H1), `envelopes`, `agreements`, `whatsapp` (POST envia, GET status), `beneficiarios` (C5), `adesao` (V5: POST multipart; GET `?exemplo`, `?status`, `?config`), `brands` (V5: lista; `?logo=`), `consent`.
 - **Componentes principais:**
-  - `EmbedShell`, `SigningEmbed`, `WebFormJourney`, `WhatsAppJourney`, `BeneficiariosJourney`.
+  - `EmbedShell`, `SigningEmbed` (aceita `buttonColor`), `WebFormJourney`, `WhatsAppJourney`, `BeneficiariosJourney`, `AdesaoLab` + `ApiPayloadDrawer` (V5).
   - `JourneyForm`, `MaestroModal`, `DocusignEmbedModal`, `AgreementSearch`, `CotacaoForm`.
 - **Páginas:**
   - `/area-cliente`: visão de conta com produtos, pendências e serviços.
@@ -82,6 +90,7 @@ Portal fictício **Fontara Seguros** (Next.js 14 + Tailwind, Netlify) que demons
   - `scripts/create-proposta-templates.mjs`;
   - `scripts/create-resgate-template.mjs`;
   - `scripts/create-cotacao-template.mjs`. É idempotente: reaproveita um template de mesmo nome sem documento; `--force` cria outro.
+  - `scripts/ensure-brands.mjs`. Idempotente: cria as brands Icatu e Fontara Seguros e atualiza as cores; `--logos` reenvia os logos de `public/brands/`.
 - **Ativos:**
   - `docs/demos/assets/build_proposta_seguro.py` (python-docx; gera o .docx da cotação com o logo `doc-gen/fontara-logo.png`);
   - `generate.py` (contratos legados e PDFs das propostas).
@@ -98,12 +107,18 @@ Portal fictício **Fontara Seguros** (Next.js 14 + Tailwind, Netlify) que demons
 | Modelo de documento "Fontara Seguros - Alteração Beneficiários" | `52cca5f1-a378-444e-aede-600250756e12` | publicado (v4), usado pelo modelo de envelope `fdd421a2` (C5) |
 | Modelo de documento "Proposta de Adesao PF" | `92a21226-566d-4792-90de-750de2eff402` | **não publicado, sem campos mapeados; nenhuma demo usa** |
 | Agreement Manager "Legados Vida e Previdencia" | 14 PDFs | processados |
+| Brand "Icatu" | `91a565bd-ba06-404f-986a-c6a4f30d20e7` | criada 02/12, com logo (V5) |
+| Brand "Fontara Seguros" | `d7892dc7-b525-4633-a1c7-7d119eccb93a` | criada 02/12, com logo (V5) |
+| Modelo de documento "Fontara - Termo de Adesão Previdência" | `6b2b5927-3326-4f48-bfcd-32c9ee48841d` | publicado 02/12 (V5) |
+| Modelo de envelope "Fontara - Termo de Adesao Previdencia (portal)" | `4555f2f2-ee91-40ad-a9a8-ab88a056d031` | criado 02/12 (V5) |
 
 Limpo em 17/11: o rascunho do workflow "Fluxo de Proposta de Adesão por API", os templates "TESTE docgen api" e os envelopes de teste. Não há workflow em rascunho nosso.
 
 ## 6. Pendências
 **Usuário:**
 - [ ] Conferir **C1 Resgate** no site publicado, abrindo e trocando Focused View ⇄ Clássica. Antes da correção dava "fetch failed"; foi uma falha de rede passageira, e agora há uma nova tentativa automática.
+
+- [ ] **V5:** autorizar envios reais por canal (e-mail, SMS, WhatsApp, SMS Auth, IDV) para validar a trilha.
 
 **Opcional (decidir se vale):**
 - [ ] Mapear os campos do modelo de documento `92a21226` (PF) e criar o PJ, para mostrar a biblioteca Modelos de documentos também no V1. Hoje o V1 usa template eSignature e funciona. Se decidir que não vale, o `92a21226` pode ser apagado.
@@ -136,6 +151,22 @@ Limpo em 17/11: o rascunho do workflow "Fluxo de Proposta de Adesão por API", o
 - **Limpeza:**
   - Templates: `PUT /folders/recyclebin` com `envelopeIds`.
   - Rascunhos: `PUT status voided` (ficam `deleted`).
+
+## 7b. graphify (grafo de conhecimento do código)
+O projeto usa o [graphify](https://github.com/safishamsi/graphify): um grafo com arquivos, funções e relações, que o Claude consulta antes de vasculhar o código.
+- **Pasta local:** `graphify-out/` (ignorada pelo git; cada clone gera a sua).
+- **Commitado** (vale para todos):
+  - seção `## graphify` no `CLAUDE.md`;
+  - `.claude/settings.json`, com os hooks `PreToolUse` que sugerem `graphify query/explain` antes de grep/leitura. Eles chamam o `graphify` do PATH e não fazem nada se ele não estiver instalado;
+  - `.gitattributes`, com o merge driver do `graph.json`.
+- **Por clone** (os git hooks ficam em `.git/hooks`, que não vai para o repositório):
+  ```bash
+  uv tool install graphifyy        # ou: pipx install graphifyy
+  graphify update .                # constrói o grafo (AST, sem custo de LLM)
+  graphify hook install            # reconstrói sozinho após commit, checkout, merge e rebase
+  ```
+- **Uso:** `graphify query "como funciona a assinatura embarcada?"`, `graphify explain "createBeneficiariosEnvelope()"`, `graphify path "CotacaoForm" "createRecipientView"`. O grafo visual fica em `graphify-out/graph.html`.
+- **Reconstrução:** roda em segundo plano depois de cada commit, com log em `~/.cache/graphify-rebuild.log`. Mudanças só em docs/imagens precisam de `/graphify --update` no Claude.
 
 ## 8. Como verificar rápido
 ```bash

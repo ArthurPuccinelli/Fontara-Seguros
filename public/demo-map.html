@@ -128,7 +128,7 @@ td.mono { font-family: var(--f-mono); font-size: 12px; white-space: nowrap; }
 <div class="wrap">
 
 <header class="top">
-  <span class="eyebrow">Fontara Seguros · DocuSign IAM · Caixa Vida e Previdência</span>
+  <span class="eyebrow">Fontara Seguros · vitrine de demos DocuSign IAM</span>
   <h1>Mapa da demo</h1>
   <p class="lead">Onde cada demo está no portal, o que dispara cada uma e quais recursos da DocuSign aparecem. As cores das etiquetas indicam a família do recurso.</p>
   <div class="links">
@@ -182,6 +182,7 @@ td.mono { font-family: var(--f-mono); font-size: 12px; white-space: nowrap; }
       <tr><td><b>V1, C4</b></td><td><span class="tag doc">Template eSignature (PDF com campos)</span></td><td>“Fontara Seguros - Proposta de Adesao PF / PJ”</td><td>Modelos → Modelos. V1: passo “Preparar modelo do eSignature” no workflow “Proposta PF/PJ (API)”</td></tr>
       <tr><td><b>C1</b></td><td><span class="tag doc">Template eSignature (PDF com campos)</span></td><td>Template ligado ao Web Form “Resgate/Portabilidade”</td><td>Modelos → Formulários da Web</td></tr>
       <tr><td><b>C5</b></td><td><span class="tag doc">Modelos de documentos (Doc Gen)</span></td><td>“Fontara Seguros - Alteração Beneficiários” (tabela dinâmica + cláusulas condicionais + assinatura) dentro do modelo de envelope “Alteracao de Beneficiarios (embarcado)”</td><td>Modelos → <b>Modelos de documentos</b> (editar e publicar atualiza o modelo de envelope sozinho)</td></tr>
+      <tr><td><b>V5</b></td><td><span class="tag doc">PDF do sistema + âncoras</span> ou <span class="tag doc">Modelos de documentos (Doc Gen)</span></td><td>Documento enviado (PDF/.docx) ou termo de exemplo .docx · “Fontara - Termo de Adesão Previdência” no modelo de envelope “Termo de Adesao Previdencia (portal)”</td><td>Envelopes enviados · Modelos → <b>Modelos de documentos</b></td></tr>
       <tr><td>C2, C3, V3, V4, D1, D2</td><td colspan="3">Não geram documento</td></tr>
     </tbody>
   </table></div>
@@ -288,6 +289,13 @@ td.mono { font-family: var(--f-mono); font-size: 12px; white-space: nowrap; }
       <ul class="show"><li>14 contratos legados com partes, vigência, valor e renovação extraídos por IA.</li><li>Busca por CPF/CNPJ cruza com o cadastro do CRM (a IA não extrai documento por padrão).</li></ul>
     </article>
 
+    <article class="demo">
+      <div class="demo-head"><span class="id">V5</span><div><h3>Termo de Adesão com marca do parceiro</h3><p class="where">Aba <b>Termo de Adesão</b> (página <code>/adesao</code>)</p></div></div>
+      <p class="trigger"><b>Gatilho:</b> marca + documento + canal → <code>POST /api/docusign/adesao</code>; marcas por <code>GET /api/docusign/brands</code>.</p>
+      <div class="flow"><span class="tag api">Brands por API</span><span class="arrow">→</span><span class="tag doc">PDF do sistema + âncoras · ou Modelo de documento com cláusulas</span><span class="arrow">→</span><span class="tag sign">Embarcado · e-mail · SMS · WhatsApp · SMS Auth / IDV</span></div>
+      <ul class="show"><li>Mesma tela, duas marcas (Icatu, Fontara Seguros): logo e cores trocam no e-mail e na assinatura.</li><li>Upload do documento do sistema (PDF ou .docx; há um termo de exemplo editável): assinatura, data e rubrica por âncora; âncora ausente é ignorada (responsável legal opcional).</li><li>Modelo DocuSign: cláusulas por produto, regime, menor e cobertura.</li><li>Ícone <b>{ }</b> mostra o payload de cada chamada à API.</li></ul>
+    </article>
+
   </div>
 </section>
 
@@ -331,6 +339,7 @@ td.mono { font-family: var(--f-mono); font-size: 12px; white-space: nowrap; }
         <tr><td>V1 Proposta (API)</td><td><i class="dot api"></i></td><td></td><td></td><td><i class="dot form"></i></td><td></td><td></td><td><i class="dot doc"></i></td><td></td><td></td><td><i class="dot sign"></i></td><td></td><td></td><td></td><td></td><td></td></tr>
         <tr><td>V2 Proposta embarcada</td><td><i class="dot api"></i></td><td></td><td></td><td></td><td><i class="dot form"></i></td><td></td><td></td><td><i class="dot doc"></i></td><td></td><td></td><td></td><td><i class="dot sign"></i></td><td></td><td></td><td><i class="dot post"></i></td></tr>
         <tr><td>V3 Acompanhamento</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><i class="dot post"></i></td><td></td><td></td></tr>
+        <tr><td>V5 Termo de Adesão</td><td></td><td></td><td><i class="dot api"></i></td><td><i class="dot form"></i></td><td></td><td></td><td></td><td><i class="dot doc"></i></td><td></td><td><i class="dot sign"></i></td><td><i class="dot sign"></i></td><td></td><td><i class="dot post"></i></td><td></td><td></td></tr>
         <tr><td>V4 Contratos</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><i class="dot post"></i></td><td></td></tr>
       </tbody>
     </table>
@@ -350,6 +359,7 @@ td.mono { font-family: var(--f-mono); font-size: 12px; white-space: nowrap; }
     <li><span><span class="id">H1</span> eSignature API pura: Focused View ⇄ Clássica</span></li>
     <li><span><span class="id">V3</span> Acompanhamento dos envelopes em tempo real</span></li>
     <li><span><span class="id">V4</span> Contratos legados com IA e vencimentos</span></li>
+    <li><span><span class="id">V5</span> Termo de Adesão: marca do parceiro, âncoras, cláusulas, canais e SMS Auth</span></li>
     <li><span><span class="id">D2</span> Fechamento: perguntas via Claude + MCP</span></li>
   </ol>
 </section>
@@ -370,6 +380,8 @@ td.mono { font-family: var(--f-mono); font-size: 12px; white-space: nowrap; }
           <tr><td>Modelos de documentos</td><td>Proposta padrão Vida · Empresarial e Patrimonial</td><td class="mono">—</td><td>H2, V2</td></tr>
           <tr><td>Modelo de documento</td><td>Fontara Seguros - Alteração Beneficiários</td><td class="mono">52cca5f1-a378-444e-aede-600250756e12</td><td>C5</td></tr>
           <tr><td>Modelo de envelope</td><td>Fontara Seguros - Alteracao de Beneficiarios (embarcado)</td><td class="mono">fdd421a2-7ec1-4f6f-ad46-edea1a9e6301</td><td>C5</td></tr>
+          <tr><td>Brand</td><td>Icatu · Fontara Seguros</td><td class="mono">91a565bd-ba06-404f-986a-c6a4f30d20e7 · d7892dc7-b525-4633-a1c7-7d119eccb93a</td><td>V5</td></tr>
+          <tr><td>Modelo de documento / envelope</td><td>Fontara - Termo de Adesão Previdência</td><td class="mono">6b2b5927-3326-4f48-bfcd-32c9ee48841d / 4555f2f2-ee91-40ad-a9a8-ab88a056d031</td><td>V5</td></tr>
         </tbody>
       </table></div>
     </div>

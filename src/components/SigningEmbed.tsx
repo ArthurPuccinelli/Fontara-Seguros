@@ -13,11 +13,13 @@ interface Props {
   email: string
   clientUserId: string
   onFinished?: (event?: unknown) => void
+  // Cor do botão no Focused View (ex.: cor da brand escolhida). Na Clássica valem as cores da própria brand.
+  buttonColor?: { background: string; text: string }
 }
 
 // Assinatura embarcada com Docusign JS. Cada abertura gera um novo recipient view
 // (URL de uso único) com frameAncestors/messageOrigins, exigidos pelo Focused View.
-export default function SigningEmbed({ envelopeId, name, email, clientUserId, onFinished }: Props) {
+export default function SigningEmbed({ envelopeId, name, email, clientUserId, onFinished, buttonColor }: Props) {
   const [mode] = useEmbedMode()
   const reactId = useId().replace(/:/g, '')
   const containerId = `docusign-signing-${reactId}`
@@ -50,7 +52,7 @@ export default function SigningEmbed({ envelopeId, name, email, clientUserId, on
           url: data.url,
           displayFormat: mode === 'focused' ? 'focused' : 'default',
           style: {
-            branding: { primaryButton: { backgroundColor: '#0f2044', color: '#ffffff' } },
+            branding: { primaryButton: { backgroundColor: buttonColor?.background || '#0f2044', color: buttonColor?.text || '#ffffff' } },
             signingNavigationButton: { finishText: 'Concluir assinatura', position: 'bottom-right' },
           },
         })
@@ -68,7 +70,8 @@ export default function SigningEmbed({ envelopeId, name, email, clientUserId, on
       cancelled = true
       clearTimeout(fallback)
     }
-  }, [envelopeId, name, email, clientUserId, mode, containerId])
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [envelopeId, name, email, clientUserId, mode, containerId, buttonColor?.background, buttonColor?.text])
 
   return (
     <div className="h-full flex flex-col">

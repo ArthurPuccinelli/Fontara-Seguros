@@ -10,6 +10,7 @@ const nav = [
   { label: 'Jornadas', href: '/canal' },
   { label: 'Acompanhamento', href: '/canal/acompanhamento' },
   { label: 'Contratos', href: '/canal/contratos' },
+  { label: 'Termo de Adesão', href: '/adesao' },
 ]
 
 export default function CanalLayout({ children }: { children: React.ReactNode }) {

@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "docusign-esign": "^8.7.0",
+    "jszip": "^3.10.2",
     "lucide-react": "^0.400.0",
     "next": "14.2.5",
     "react": "^18",
