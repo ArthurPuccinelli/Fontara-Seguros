@@ -33,3 +33,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# graphify (grafo de conhecimento local; reconstruído pelos git hooks — ver docs/HANDOFF.md)
+graphify-out/
