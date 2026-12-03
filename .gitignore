@@ -36,3 +36,5 @@ next-env.d.ts
 
 # graphify (grafo de conhecimento local; reconstruído pelos git hooks — ver docs/HANDOFF.md)
 graphify-out/
+
+__pycache__/

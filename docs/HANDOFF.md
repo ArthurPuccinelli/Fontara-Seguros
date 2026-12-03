@@ -5,14 +5,19 @@
 > 2. Casos de uso (roteiro e IDs de cada um):
 >    - [`demos/caixa-vida-previdencia.md`](demos/caixa-vida-previdencia.md): POPs (formulários manuais);
 >    - [`demos/icatu-adesao-branding.md`](demos/icatu-adesao-branding.md): Termo de Adesão, âncoras, cláusulas e branding por parceiro.
+>    - [`demos/gestao-procuracoes.md`](demos/gestao-procuracoes.md): D3, emissão de procurações pelo Agreement Desk (fora do portal).
+>    - [`demos/verificacao-poderes.md`](demos/verificacao-poderes.md): D4, verificação de poderes com agente próprio (fora do portal).
 > 3. [`../public/demo-map.html`](../public/demo-map.html): mapa da demo para o apresentador, publicado em `/demo-map`.
 >
-> Última atualização: **02/12/2026**.
+> Última atualização: **03/12/2026**.
+>
+> Guia de uso de todas as demos (o que faz, passo a passo, o que falar): doc compartilhável https://claude.ai/artifact/45HY5J8bPZQRWj22Ju6ufP
 
 ## 1. O que é
 **Fontara Seguros** é uma seguradora fictícia: um portal (Next.js 14 + Tailwind, Netlify) que serve de **vitrine de demos DocuSign IAM**. O projeto é o Fontara, não um cliente. Casos de uso de mercado inspiram as demos:
 - **Caixa Vida e Previdência:** "zerar os POPs" (formulários manuais). Demos H1–V4.
 - **Icatu:** Termo de Adesão com documento do sistema (âncoras), cláusulas variáveis e branding por parceiro. Demo V5, página `/adesao`.
+- **Jurídico de grupo financeiro:** emissão de procurações (D3) e verificação de quem tem poderes para assinar (D4), 100% na plataforma.
 
 - **Público:** https://fontaraseguros.netlify.app
 - **Mapa da demo:** https://fontaraseguros.netlify.app/demo-map
@@ -53,6 +58,8 @@
 | V4 | Canal → Contratos | Busca Navigator por CPF/CNPJ e vencimento (14 contratos legados) | Agreement Manager |
 | V5 | Canal → Termo de Adesão (página `/adesao`) | Brand escolhida por API (Icatu / Fontara Seguros) → documento do sistema com **âncoras** (upload de PDF/.docx ou exemplo .docx) **ou** modelo de documento com **cláusulas** → embarcado / e-mail / SMS / WhatsApp / e-mail + aviso → **SMS Auth ou IDV** → status; ícone `{ }` mostra o payload | Brands `91a565bd` / `d7892dc7`; modelo de documento `6b2b5927`, modelo de envelope `4555f2f2` |
 | D1, D2 | Fora do portal | Console DocuSign; Claude + Docusign MCP | — |
+| D3 | Fora do portal: Agreement Desk → pedido "Procuração" | Matriz de alçadas (lookup) → modelo de documento → 2 diretores com IDV → Agreement Manager (tipo "Procuração Corporativa") + painel no Insights | Workflow `0d8d4587`, modelo de documento `907187cd`, painel `1c1effce` |
+| D4 | Fora do portal: Agreement Desk → pedido "Assinatura com poderes" | Agente próprio lê o documento anexado, identifica o poder, busca a procuração vigente e posta no pedido quem assina; envio manual | Workflow `97dd2307`, agente "Fontara Verificador de Poderes" |
 
 **Modelos de documentos** (biblioteca Doc Gen) aparecem em **H2, V2 e C5**. Em H2 e V2:
 - Vida usa "Proposta padrão Vida".
@@ -119,6 +126,9 @@ Limpo em 17/11: o rascunho do workflow "Fluxo de Proposta de Adesão por API", o
 - [ ] Conferir **C1 Resgate** no site publicado, abrindo e trocando Focused View ⇄ Clássica. Antes da correção dava "fetch failed"; foi uma falha de rede passageira, e agora há uma nova tentativa automática.
 
 - [ ] **V5:** autorizar envios reais por canal (e-mail, SMS, WhatsApp, SMS Auth, IDV) para validar a trilha.
+
+- [ ] **D4:** publicar o workflow `97dd2307` com a etapa "Send Message from a Request" (a caixa de declaração é do usuário) e refazer o teste do caso 5; depois os casos 3, 1 e 2.
+- [ ] **D3:** teste ponta a ponta (3 casos) e `ds agm test --run` quando a extração da PRC-0111 e da PRC-0106 terminar.
 
 **Opcional (decidir se vale):**
 - [ ] Mapear os campos do modelo de documento `92a21226` (PF) e criar o PJ, para mostrar a biblioteca Modelos de documentos também no V1. Hoje o V1 usa template eSignature e funciona. Se decidir que não vale, o `92a21226` pode ser apagado.

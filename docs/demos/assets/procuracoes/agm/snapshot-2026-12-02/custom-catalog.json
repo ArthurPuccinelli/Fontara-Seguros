@@ -1,0 +1,3409 @@
+{
+  "accountName": "Fontara Financial ",
+  "accountId": "ec21792a-93fd-42e6-b819-8ae005bf5023",
+  "environment": "demo",
+  "catalogCreatedAt": "2026-12-02T17:53:15.017Z",
+  "customAgreementTypes": [
+    {
+      "key": "C_BrazilianContractTaxAnalysis",
+      "displayName": "Análise Tributária de Contrato",
+      "category": "BusinessServices",
+      "customExtractionEnabled": true,
+      "aiDefinition": "A Brazilian commercial contract that needs tax reform impact analysis covering price structure, tax rebalancing clauses, tax allocation, fiscal document obligations, and compliance with IBS/CBS transition.",
+      "fields": {
+        "defaultStandardFields": [
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Tributos expressamente mencionados",
+          "Cláusula de reequilíbrio tributário",
+          "Alíquota ou percentual tributário fixado",
+          "Repasse de aumento de carga tributária",
+          "Compartilhamento de ganho de crédito tributário",
+          "Regime tributário da contraparte",
+          "Natureza principal da operação",
+          "Local de incidência ou destino da operação",
+          "Benefício fiscal considerado no preço",
+          "Adequação documental fiscal"
+        ]
+      },
+      "docs": [
+        {
+          "agreementUrl": "https://apps-d.docusign.com/send/navigator/agreements/ca1145b4-9f94-4150-9b70-4f5391ae6df6",
+          "docName": "01_FF-2026-001_MSA_Asteria.docx"
+        },
+        {
+          "agreementUrl": "https://apps-d.docusign.com/send/navigator/agreements/87ad2f18-9387-49ba-871c-35739377e603",
+          "docName": "02_FF-2026-002_SOW_Asteria.docx"
+        },
+        {
+          "agreementUrl": "https://apps-d.docusign.com/send/navigator/agreements/2170d0d5-33ca-4545-bb68-fd3ec302af0b",
+          "docName": "03_FF-2026-003_Aditivo_Asteria.docx"
+        },
+        {
+          "agreementUrl": "https://apps-d.docusign.com/send/navigator/agreements/c7cfff25-30fa-49f4-9847-4ead761fe026",
+          "docName": "04_FF-2026-004_DPA_Asteria.docx"
+        },
+        {
+          "agreementUrl": "https://apps-d.docusign.com/send/navigator/agreements/19039786-afd7-4ace-bf21-b9a69b05a7d6",
+          "docName": "05_FF-2026-005_SaaS_NuvemClara.docx"
+        },
+        {
+          "agreementUrl": "https://apps-d.docusign.com/send/navigator/agreements/cf8b7881-fbdb-48d4-87c3-b8b24752cdd8",
+          "docName": "06_FF-2026-006_Fornecimento_Orion.docx"
+        },
+        {
+          "agreementUrl": "https://apps-d.docusign.com/send/navigator/agreements/49a3c47e-649a-4543-bdeb-33bd0630b5b8",
+          "docName": "08_FF-2026-008_Credito_MetalurgicaHorizonte.docx"
+        },
+        {
+          "agreementUrl": "https://apps-d.docusign.com/send/navigator/agreements/038a56d1-ef88-4d1b-9ad8-d5d1eae517c4",
+          "docName": "11_BL_FF-2026-011_backoffice.docx"
+        },
+        {
+          "agreementUrl": "https://apps-d.docusign.com/send/navigator/agreements/0030427e-7d2e-461b-b621-0a39f6b6b2eb",
+          "docName": "12_CM_FF-2026-012_erp.docx"
+        },
+        {
+          "agreementUrl": "https://apps-d.docusign.com/send/navigator/agreements/40c96c06-7daa-405c-9a5f-535d4d3f3638",
+          "docName": "15_BL_FF-2026-015_supply.docx"
+        }
+      ]
+    },
+    {
+      "key": "C_CallCenterAditivo",
+      "displayName": "Call Center - Aditivo Especifico",
+      "category": "BusinessServices",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Aditivo, adendo ou alteracao contratual que modifica EXCLUSIVAMENTE uma unica Ordem de Servico (OS) ou Proposta de Atendimento (PA) de call center ja existente - por exemplo, aumentando ou reduzindo posicoes de atendimento de uma celula especifica, alterando escopo, preco ou SLA de apenas aquela OS. Diferente do Aditivo Transversal, este NAO menciona impacto sobre outras OSs irmas ou outras celulas. Sempre referencia explicitamente o numero da OS ou PA que esta alterando (seu pai estrutural direto). Nao classificar como Amendment generico se o conteudo tratar de posicoes de atendimento, celulas de call center ou SLA - use este tipo especifico.",
+      "fields": {
+        "defaultStandardFields": [
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Tributos expressamente mencionados",
+          "Cláusula de reequilíbrio tributário",
+          "Alíquota ou percentual tributário fixado",
+          "Repasse de aumento de carga tributária",
+          "Compartilhamento de ganho de crédito tributário",
+          "Regime tributário da contraparte",
+          "Natureza principal da operação",
+          "Local de incidência ou destino da operação",
+          "Benefício fiscal considerado no preço",
+          "Adequação documental fiscal",
+          "CW Bruto",
+          "CW Normalizado",
+          "Papel Documental",
+          "Celula Operacional",
+          "PA ou Servico",
+          "Nome do Fornecedor",
+          "CNPJ do Fornecedor",
+          "Nome da Entidade Contratante",
+          "CNPJ da Contratante",
+          "Referencia ao Pai Estrutural",
+          "Documentos Afetados",
+          "Escopo do Aditivo",
+          "Evidencia do Relacionamento",
+          "Nivel de Confianca"
+        ]
+      },
+      "docs": [
+        {
+          "agreementUrl": "https://apps-d.docusign.com/send/navigator/agreements/e89770f4-ec8b-4fc3-a95f-8f6a3247731b",
+          "docName": "aditivo_04_cartoes_ampliacao_mar2018.docx"
+        }
+      ]
+    },
+    {
+      "key": "C_CallCenterAditivoTransversal",
+      "displayName": "Call Center - Aditivo Transversal",
+      "category": "BusinessServices",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Aditivo, adendo ou alteracao contratual de servicos de call center que possui um unico pai estrutural (tipicamente o Contrato Master ou uma PA ampla), mas que impacta DIRETAMENTE VARIAS Ordens de Servico (OS) ou celulas de atendimento simultaneamente - por exemplo, um reajuste anual de precos aplicado a multiplas celulas (AT-CAR, AT-PF, AT-PJ), ou uma mudanca de regime operacional (ex.: trabalho remoto) aplicavel a todas as celulas vigentes. Geralmente contem uma tabela ou lista explicita de 'documentos afetados' ou 'operacoes vigentes' e pode conter excecoes (celulas nao afetadas). Diferente do Aditivo Especifico, que altera apenas uma OS.",
+      "fields": {
+        "defaultStandardFields": [
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Tributos expressamente mencionados",
+          "Cláusula de reequilíbrio tributário",
+          "Alíquota ou percentual tributário fixado",
+          "Repasse de aumento de carga tributária",
+          "Compartilhamento de ganho de crédito tributário",
+          "Regime tributário da contraparte",
+          "Natureza principal da operação",
+          "Local de incidência ou destino da operação",
+          "Benefício fiscal considerado no preço",
+          "Adequação documental fiscal",
+          "CW Bruto",
+          "CW Normalizado",
+          "Papel Documental",
+          "Celula Operacional",
+          "PA ou Servico",
+          "Nome do Fornecedor",
+          "CNPJ do Fornecedor",
+          "Nome da Entidade Contratante",
+          "CNPJ da Contratante",
+          "Referencia ao Pai Estrutural",
+          "Documentos Afetados",
+          "Escopo do Aditivo",
+          "Evidencia do Relacionamento",
+          "Nivel de Confianca"
+        ]
+      },
+      "docs": [
+        {
+          "agreementUrl": "https://apps-d.docusign.com/send/navigator/agreements/9e6e7c0c-d900-4521-bc70-1b86fcb5d6f0",
+          "docName": "Aditivo_reajuste_anual_2019_todas_OS.docx"
+        },
+        {
+          "agreementUrl": "https://apps-d.docusign.com/send/navigator/agreements/1b836243-18f2-4d7e-86b7-363326950fd9",
+          "docName": "scan_aditivo_2020_pag2em_diante.docx"
+        }
+      ]
+    },
+    {
+      "key": "C_CallCenterAnexo",
+      "displayName": "Call Center - Anexo ou Tabela",
+      "category": "BusinessServices",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Anexo, tabela de precos, tabela de condicoes comerciais ou documento complementar vinculado a uma Ordem de Servico (OS) ou Proposta de Atendimento (PA) de call center ja existente. Tipicamente contem apenas dados tabulares (precos por posicao de atendimento, valores variaveis por minuto, regras de faturamento e reajuste) sem clausulas contratuais completas de qualificacao de partes, objeto ou vigencia geral. Sempre menciona explicitamente a qual PA ou OS integra.",
+      "fields": {
+        "defaultStandardFields": [
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Tributos expressamente mencionados",
+          "Cláusula de reequilíbrio tributário",
+          "Alíquota ou percentual tributário fixado",
+          "Repasse de aumento de carga tributária",
+          "Compartilhamento de ganho de crédito tributário",
+          "Regime tributário da contraparte",
+          "Natureza principal da operação",
+          "Local de incidência ou destino da operação",
+          "Benefício fiscal considerado no preço",
+          "Adequação documental fiscal",
+          "CW Bruto",
+          "CW Normalizado",
+          "Papel Documental",
+          "Celula Operacional",
+          "PA ou Servico",
+          "Nome do Fornecedor",
+          "CNPJ do Fornecedor",
+          "Nome da Entidade Contratante",
+          "CNPJ da Contratante",
+          "Referencia ao Pai Estrutural",
+          "Documentos Afetados",
+          "Escopo do Aditivo",
+          "Evidencia do Relacionamento",
+          "Nivel de Confianca"
+        ]
+      },
+      "docs": [
+        {
+          "agreementUrl": "https://apps-d.docusign.com/send/navigator/agreements/77eb53c0-bf4c-4ed3-8686-d437a8c5cc37",
+          "docName": "Tabela_precos_PJ_anexo_I_2017.docx"
+        }
+      ]
+    },
+    {
+      "key": "C_CallCenterMaster",
+      "displayName": "Call Center - Contrato Master",
+      "category": "BusinessServices",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Contrato Master de Prestacao de Servicos de Atendimento e Call Center. Documento raiz e mais amplo da hierarquia contratual entre a Contratante (Fontara Financial ou entidade do grupo) e o fornecedor de call center. Estabelece condicoes gerais (obrigacoes, confidencialidade, protecao de dados, regras de reajuste, vigencia longa de 60 meses ou mais) aplicaveis a todas as contratacoes futuras, mas normalmente NAO contem precos, posicoes de atendimento ou SLAs especificos - esses ficam em documentos filhos (PA/OS). Geralmente identificado pelo titulo 'Contrato Master', 'Acordo Mestre' ou 'Instrumento Principal', e nao referencia nenhum outro documento contratual como sua origem.",
+      "fields": {
+        "defaultStandardFields": [
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "CPF ou CNPJ",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Tributos expressamente mencionados",
+          "Cláusula de reequilíbrio tributário",
+          "Alíquota ou percentual tributário fixado",
+          "Repasse de aumento de carga tributária",
+          "Compartilhamento de ganho de crédito tributário",
+          "Regime tributário da contraparte",
+          "Natureza principal da operação",
+          "Local de incidência ou destino da operação",
+          "Benefício fiscal considerado no preço",
+          "Adequação documental fiscal",
+          "CW Bruto",
+          "CW Normalizado",
+          "Papel Documental",
+          "Celula Operacional",
+          "PA ou Servico",
+          "Nome do Fornecedor",
+          "CNPJ do Fornecedor",
+          "Nome da Entidade Contratante",
+          "CNPJ da Contratante",
+          "Referencia ao Pai Estrutural",
+          "Documentos Afetados",
+          "Escopo do Aditivo",
+          "Evidencia do Relacionamento",
+          "Nivel de Confianca"
+        ]
+      },
+      "docs": [
+        {
+          "agreementUrl": "https://apps-d.docusign.com/send/navigator/agreements/4560c07a-cb8a-4748-9667-c63024f39530",
+          "docName": "contrato_mestre_prestacao_servicos_2016_assinado.docx"
+        }
+      ]
+    },
+    {
+      "key": "C_CallCenterOS",
+      "displayName": "Call Center - Ordem de Servico",
+      "category": "BusinessServices",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Ordem de Servico (OS), SOW, Pedido Operacional ou Formulario de Pedido de servicos de call center vinculado a uma Proposta de Atendimento (PA) e/ou Contrato Master. Este e um documento OPERACIONAL de terceirizacao de atendimento ao cliente/call center (SAC, telemarketing, central de cartoes, suporte, backoffice), NAO um pedido de compra de bens fisicos ou materiais. Contem detalhamento especifico de uma celula operacional (ex.: AT-CAR, AT-PF, AT-MULTI): quantidade de posicoes de atendimento, volumetria de chamadas/atendimentos, indicadores de nivel de servico (SLA, TMA, taxa de abandono), tabela de precos por posicao/minuto, horarios de operacao e local de prestacao dos servicos. Mesmo quando o titulo do documento usa 'Formulario de Pedido', 'Pedido Operacional' ou 'Ordem de Compra', se o conteudo descreve posicoes de atendimento, celulas de call center, TMA e SLA de atendimento ao cliente, classifique como esta OS de call center, nao como um pedido de compra generico.",
+      "fields": {
+        "defaultStandardFields": [
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Tributos expressamente mencionados",
+          "Cláusula de reequilíbrio tributário",
+          "Alíquota ou percentual tributário fixado",
+          "Repasse de aumento de carga tributária",
+          "Compartilhamento de ganho de crédito tributário",
+          "Regime tributário da contraparte",
+          "Natureza principal da operação",
+          "Local de incidência ou destino da operação",
+          "Benefício fiscal considerado no preço",
+          "Adequação documental fiscal",
+          "CW Bruto",
+          "CW Normalizado",
+          "Papel Documental",
+          "Celula Operacional",
+          "PA ou Servico",
+          "Nome do Fornecedor",
+          "CNPJ do Fornecedor",
+          "Nome da Entidade Contratante",
+          "CNPJ da Contratante",
+          "Referencia ao Pai Estrutural",
+          "Documentos Afetados",
+          "Escopo do Aditivo",
+          "Evidencia do Relacionamento",
+          "Nivel de Confianca"
+        ]
+      },
+      "docs": [
+        {
+          "agreementUrl": "https://apps-d.docusign.com/send/navigator/agreements/ba3edf97-e396-42c9-ac99-f52e14b473cd",
+          "docName": "OS_cartoes_AT-CAR_2017_final_v2.docx"
+        },
+        {
+          "agreementUrl": "https://apps-d.docusign.com/send/navigator/agreements/3aba940a-cdd9-4cda-b7e4-f565fc283c60",
+          "docName": "scan_0047_final_v2.docx"
+        },
+        {
+          "agreementUrl": "https://apps-d.docusign.com/send/navigator/agreements/93fb5500-c3e3-4327-8657-bcf7b08bf5dc",
+          "docName": "OS_MULTI_2019_v3_FINAL_revisado.docx"
+        }
+      ]
+    },
+    {
+      "key": "C_CallCenterPA",
+      "displayName": "Call Center - Proposta de Atendimento (PA)",
+      "category": "BusinessServices",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Proposta de Atendimento (PA) de servicos de call center - contrato operacional que formaliza uma contratacao mais ampla vinculada a um Contrato Master ja existente, podendo abranger uma ou mais celulas de atendimento (ex.: AT-PJ, AT-PF, AT-CAR). Geralmente cita explicitamente o numero do Contrato Master do qual depende, define parametros gerais como posicoes de atendimento, niveis de servico e horarios, mas remete o detalhamento operacional fino a Ordens de Servico (OS) especificas. Identificado por titulos como 'Proposta de Atendimento', 'PA n.' ou 'contrato operacional'.",
+      "fields": {
+        "defaultStandardFields": [
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Tributos expressamente mencionados",
+          "Cláusula de reequilíbrio tributário",
+          "Alíquota ou percentual tributário fixado",
+          "Repasse de aumento de carga tributária",
+          "Compartilhamento de ganho de crédito tributário",
+          "Regime tributário da contraparte",
+          "Natureza principal da operação",
+          "Local de incidência ou destino da operação",
+          "Benefício fiscal considerado no preço",
+          "Adequação documental fiscal",
+          "CW Bruto",
+          "CW Normalizado",
+          "Papel Documental",
+          "Celula Operacional",
+          "PA ou Servico",
+          "Nome do Fornecedor",
+          "CNPJ do Fornecedor",
+          "Nome da Entidade Contratante",
+          "CNPJ da Contratante",
+          "Referencia ao Pai Estrutural",
+          "Documentos Afetados",
+          "Escopo do Aditivo",
+          "Evidencia do Relacionamento",
+          "Nivel de Confianca"
+        ]
+      },
+      "docs": [
+        {
+          "agreementUrl": "https://apps-d.docusign.com/send/navigator/agreements/3ce72840-4ca8-4aa2-a765-9e64fd14140f",
+          "docName": "PA_001_atend_empresas_PJ_2017_v1.docx"
+        }
+      ]
+    },
+    {
+      "key": "C_Compraevendadeimóvel",
+      "displayName": "Compra e venda de imóvel",
+      "category": "BusinessServices",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Compra e venda de imóvel",
+      "fields": {
+        "defaultStandardFields": [
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "Nome do vendedor",
+          "Nome do Comprador",
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Prazo de Pagamento",
+          "Tributos expressamente mencionados",
+          "Cláusula de reequilíbrio tributário",
+          "Alíquota ou percentual tributário fixado",
+          "Repasse de aumento de carga tributária",
+          "Compartilhamento de ganho de crédito tributário",
+          "Regime tributário da contraparte",
+          "Natureza principal da operação",
+          "Local de incidência ou destino da operação",
+          "Benefício fiscal considerado no preço",
+          "Adequação documental fiscal",
+          "Registro do imóvel",
+          "Campo Novo"
+        ]
+      }
+    },
+    {
+      "key": "C_Imobiliario",
+      "displayName": "Imobiliario",
+      "category": "BusinessServices",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Acordos da Industria Imobiliária ",
+      "fields": {
+        "defaultStandardFields": [
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "Nome do vendedor",
+          "Nacionalidade",
+          "Estado civil",
+          "Profissão",
+          "RG",
+          "CPF",
+          "Nome do Comprador",
+          "Estado civil comprador",
+          "Estado civil comprador lista",
+          "Matricula do imóvel",
+          "Forma de pagamento",
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Tributos expressamente mencionados",
+          "Cláusula de reequilíbrio tributário",
+          "Alíquota ou percentual tributário fixado",
+          "Repasse de aumento de carga tributária",
+          "Compartilhamento de ganho de crédito tributário",
+          "Regime tributário da contraparte",
+          "Natureza principal da operação",
+          "Local de incidência ou destino da operação",
+          "Benefício fiscal considerado no preço",
+          "Adequação documental fiscal"
+        ]
+      }
+    },
+    {
+      "key": "C_Atadereunião",
+      "displayName": "Ata de reunião",
+      "category": "Miscellaneous",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Ata de reunião",
+      "fields": {
+        "defaultStandardFields": [
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Tributos expressamente mencionados",
+          "Cláusula de reequilíbrio tributário",
+          "Alíquota ou percentual tributário fixado",
+          "Repasse de aumento de carga tributária",
+          "Compartilhamento de ganho de crédito tributário",
+          "Regime tributário da contraparte",
+          "Natureza principal da operação",
+          "Local de incidência ou destino da operação",
+          "Benefício fiscal considerado no preço",
+          "Adequação documental fiscal"
+        ]
+      }
+    },
+    {
+      "key": "C_ForaDaHierarquia",
+      "displayName": "Fora da Hierarquia (Apoio ou Certificado)",
+      "category": "Miscellaneous",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Certificado de conclusao de assinatura eletronica (ex.: Docusign Certificate of Completion), envelope de assinatura, ou documento de apoio administrativo sem valor contratual operacional proprio, relacionado a contratos de call center mas que NAO e, em si, um instrumento contratual. Tipicamente contem apenas metadados de assinatura (signatarios, datas, IPs, envelope ID) e declara explicitamente nao constituir instrumento contratual.",
+      "fields": {
+        "defaultStandardFields": [
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Tributos expressamente mencionados",
+          "Cláusula de reequilíbrio tributário",
+          "Alíquota ou percentual tributário fixado",
+          "Repasse de aumento de carga tributária",
+          "Compartilhamento de ganho de crédito tributário",
+          "Regime tributário da contraparte",
+          "Natureza principal da operação",
+          "Local de incidência ou destino da operação",
+          "Benefício fiscal considerado no preço",
+          "Adequação documental fiscal",
+          "Papel Documental",
+          "Nome do Fornecedor",
+          "Nome da Entidade Contratante"
+        ]
+      },
+      "docs": [
+        {
+          "agreementUrl": "https://apps-d.docusign.com/send/navigator/agreements/ede8b65a-b193-43d8-b3f0-7f69b8320974",
+          "docName": "CERT_assinatura_OS_CAR_001_2017_docusign.docx"
+        }
+      ]
+    },
+    {
+      "key": "C_SeguroSinistro",
+      "displayName": "Seguro Sinistro",
+      "category": "Miscellaneous",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Seguros",
+      "fields": {
+        "defaultStandardFields": [
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [
+          "Governing Law"
+        ],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "CPF ou CNPJ",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Tributos expressamente mencionados",
+          "Número do seguro",
+          "Número do Sinistro",
+          "Placa do veículo",
+          "Chassi do veículo",
+          "Modelo do Veículo",
+          "Data do Sinistro",
+          "Cláusula de reequilíbrio tributário",
+          "Alíquota ou percentual tributário fixado",
+          "Repasse de aumento de carga tributária",
+          "Compartilhamento de ganho de crédito tributário",
+          "Regime tributário da contraparte",
+          "Natureza principal da operação",
+          "Local de incidência ou destino da operação",
+          "Benefício fiscal considerado no preço",
+          "Adequação documental fiscal"
+        ]
+      }
+    }
+  ],
+  "fields": [
+    {
+      "key": "C_Nomedovendedor",
+      "displayName": "Nome do vendedor",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Nome do vendedor",
+      "examples": {
+        "en": []
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_Nacionalidade",
+      "displayName": "Nacionalidade",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Nacionalidade do vendedor",
+      "examples": {
+        "en": []
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_Estadocivil",
+      "displayName": "Estado civil",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Estado civil do vendedor",
+      "examples": {
+        "en": []
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_Profisso",
+      "displayName": "Profissão",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Profissão do vendedor",
+      "examples": {
+        "en": []
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_RG",
+      "displayName": "RG",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "RH vendedor",
+      "examples": {
+        "en": []
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_CPF",
+      "displayName": "CPF",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "CPF do vendedor",
+      "examples": {
+        "en": []
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_NomedoComprador",
+      "displayName": "Nome do Comprador",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Nome do Comprador",
+      "examples": {
+        "en": []
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_Estadocivilcomprador",
+      "displayName": "Estado civil comprador",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Estado civil comprador",
+      "examples": {
+        "en": []
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_Estadocivilcompradorlista",
+      "displayName": "Estado civil comprador lista",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Estado civil comprador",
+      "examples": {
+        "en": []
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_Matriculadoimvel",
+      "displayName": "Matricula do imóvel",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Matricula de identificação do imóvel",
+      "examples": {
+        "en": []
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_Formadepagamento",
+      "displayName": "Forma de pagamento",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Forma de pagamento",
+      "examples": {
+        "en": []
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_IPCA_f5T5VU",
+      "displayName": "IPCA",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "IPCA",
+      "examples": {
+        "en": []
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_ÍndicedeReajuste_JHa6If",
+      "displayName": "Índice de Reajuste Financeiro",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "A sigla do índice econômico ou da fórmula estabelecida para o reajuste anual dos preços previstos no contrato.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "Os preços praticados neste Contrato serão reajustados anualmente, a cada 12 (doze) meses contados da Data-Base (1º dia do mês de início da Vigência Inicial), com base na variação acumulada do Índice Geral de Preços – Mercado (IGP-M), divulgado pela Fundação Getulio Vargas (FGV), apurada no período de 12 (doze) meses imediatamente anterior à data-base do reajuste, conforme a fórmula: P₁ = P₀ × (1 + IGP-M acumulado/100). ",
+            "confirmedValue": "IGP-M"
+          },
+          {
+            "exampleText": "Os preços praticados neste Contrato serão reajustados anualmente, a cada 12 (doze) meses contados da Data-Base (data de assinatura deste instrumento), com base na variação acumulada do Índice Nacional de Preços ao Consumidor Amplo (IPCA), divulgado pelo Instituto Brasileiro de Geografia e Estatística (IBGE), apurada no período de 12 (doze) meses imediatamente anterior à data-base do reajuste, conforme a Contrato CTR-FOR-2026-014 – Fontara Financial / TECHNOVA SISTEMAS E CLOUD LTDA. Página 5 de 16 fórmula: P₁ = P₀ × (1 + IPCA acumulado/100), sem aplicação de piso ou teto, refletindo integralmente a variação apurada pelo índice. ",
+            "confirmedValue": "IPCA"
+          },
+          {
+            "exampleText": "Em razão da natureza operacional do serviço, os preços praticados neste Contrato serão reajustados semestralmente, a cada 6 (seis) meses contados da Data-Base (data de assinatura deste instrumento), com base na variação acumulada do IPCA (IBGE) apurada no semestre imediatamente anterior, conforme a fórmula: P₁ = P₀ × (1 + IPCA acumulado no semestre/100), aplicável tanto ao valor fixo mensal por rota quanto ao valor unitário por remessa excedente previstos no Anexo II. ",
+            "confirmedValue": "IPCA"
+          },
+          {
+            "exampleText": "Os preços praticados neste Contrato serão reajustados anualmente, a cada 12 (doze) meses contados da Data-Base (data de início da Vigência Inicial), aplicando-se o maior valor entre a variação acumulada do IPCA (IBGE) e a variação acumulada do Índice do Custo de Vida – Cesta Básica (ICV), apurado pelo DIEESE, no período de 12 (doze) meses imediatamente anterior à data-base do reajuste.",
+            "confirmedValue": "IPCA"
+          },
+          {
+            "exampleText": "Os preços praticados neste Contrato serão reajustados anualmente, a cada 12 (doze) meses contados da Data-Base (data-base da categoria profissional de vigilantes, fixada em 1º de maio de cada ano), aplicando-se o maior valor entre: (i) a variação acumulada do Índice Nacional de Preços ao Consumidor (INPC), divulgado pelo IBGE, acrescida de adicional fixo de 0,5% (zero vírgula cinco por cento) ao ano; e (ii) o percentual de reajuste salarial da categoria de vigilantes fixado em Convenção Coletiva de Trabalho (CCT) no período correspondente. ",
+            "confirmedValue": "INPC + CCT"
+          }
+        ]
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_CPFouCNPJ",
+      "displayName": "CPF ou CNPJ",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "CPF (Cadastro de Pessoa Física): identificador fiscal de pessoas físicas (indivíduos) no Brasil, composto por 11 (onze) dígitos numéricos, podendo constar em formato apresentado como 123.456.789-09 ou sem formatação, como 12345678909, sendo os 2 (dois) últimos dígitos verificadores. Em documentos, é normalmente identificado pelos rótulos \"CPF\", \"CPF nº\", \"CPF:\" ou \"Cadastro de Pessoa Física\". CNPJ (Cadastro Nacional da Pessoa Jurídica): identificador fiscal de pessoas jurídicas (empresas) no Brasil, tradicionalmente composto por 14 (quatorze) dígitos numéricos, podendo constar em formato apresentado como 12.345.678/0001-95 ou sem formatação, como 12345678000195, sendo os 2 (dois) últimos dígitos verificadores. Em documentos emitidos a partir de 2026, o CNPJ poderá ser alfanumérico, contendo letras (A-Z) e números (0-9) nos 12 (doze) primeiros caracteres, permanecendo os 2 (dois) últimos caracteres numéricos. Exemplo do novo formato: 12.ABC.345/01DE-35 ou 12ABC34501DE35. Em documentos, é normalmente identificado pelos rótulos \"CNPJ\", \"CNPJ nº\", \"CNPJ:\" ou \"Cadastro Nacional da Pessoa Jurídica\".",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "29.881.407/0001-56",
+            "confirmedValue": "29.881.407/0001-56"
+          },
+          {
+            "exampleText": "Zênite Sistemas S/A, pessoa jurídica de direito privado, inscrita no CNPJ sob o nº 749.242.356/0129-83, com sede na Av. Engenheiro Luís Carlos Berrini, nº 2209, Jardim Paulista, Rio de Janeiro/RJ, CEP 04528-831, neste ato representada por seu(sua) Diretor de Operações, Mariana Sousa Lima, portador(a) do CPF nº 738.052.194-61. ",
+            "confirmedValue": "738.052.194-61"
+          },
+          {
+            "exampleText": "CNPJ 29.881.407/0001-56 ",
+            "confirmedValue": "29.881.407/0001-56"
+          },
+          {
+            "exampleText": "CONTRATADA: VERTICE ATENDIMENTO INTEGRADO S.A., sociedade anonima de capital fechado, inscrita no CNPJ/MF sob o n. 12.345.678/0001-90, com sede na Rua Funchal, n. 573, 8. andar, Vila Olimpia, CEP 04551-060, Sao Paulo - SP, neste ato representada por seu Diretor Presidente, Sr. RICARDO HENRIQUE NASCIMENTO BRAGA, portador do RG n. 18.903.456-X SSP/SP e do CPF n. 123.456.789-00, doravante denominada simplesmente \"CONTRATADA\" ou \"VERTICE\"; ",
+            "confirmedValue": "123.456.789-00"
+          },
+          {
+            "exampleText": "CONTRATADA: VERTICE ATENDIMENTO INTEGRADO S.A., CNPJ 12.345.678/0001-90, ",
+            "confirmedValue": "12.345.678/0001-90"
+          }
+        ]
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_TipoDePreçoContratado_7atuHb",
+      "displayName": "Tipo de preço contratado",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Identify whether the contract price is stated as tax-inclusive, tax-exclusive with taxes charged separately, mixed depending on the item, or unclear.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "O preço total é de R$ 740.000,00, incluindo equipamentos, embalagem, transporte, seguro, instalação, tributos incidentes na venda e documentação.",
+            "confirmedValue": "Gross / tax-inclusive"
+          },
+          {
+            "exampleText": "Salvo disposição específica em contrário, os preços deste instrumento representam a remuneração econômica da Parte fornecedora antes dos tributos indiretos incidentes sobre a operação. IBS, CBS e outros tributos que a lei determine destacar ou cobrar adicionalmente serão acrescidos ao documento fiscal, observadas retenções legais.",
+            "confirmedValue": "Net / taxes added on top"
+          },
+          {
+            "exampleText": "O valor global estimado do presente Contrato-Mestre é de R$ 4.680.000,00 (quatro milhões, seiscentos e oitenta mil reais), correspondente, nesta data, a remuneração mensal base de R$ 130.000,00 (cento e trinta mil reais), sem prejuízo de ordens de serviço, despesas reembolsáveis e tributos incidentes.",
+            "confirmedValue": "Not clear"
+          }
+        ]
+      },
+      "category": "FinancialCategory",
+      "dropdownOptions": [
+        {
+          "name": "Gross / tax-inclusive",
+          "description": "The agreed price already includes applicable taxes within the stated amount. Taxes are not added separately on top of the listed price."
+        },
+        {
+          "name": "Net / taxes added on top",
+          "description": "The agreed price is stated before taxes, and applicable taxes are charged separately in addition to the listed amount."
+        },
+        {
+          "name": "Mixed / depends on item",
+          "description": "Some items or services are priced tax-inclusive while others are billed with taxes added on top, or the treatment varies by component."
+        },
+        {
+          "name": "Not clear",
+          "description": "The contract does not clearly state whether the agreed price is tax-inclusive or tax-exclusive."
+        }
+      ]
+    },
+    {
+      "key": "C_TaxLiabilityAllocation",
+      "displayName": "Responsabilidade por passivo tributário",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Identify how the contract allocates responsibility for tax assessments, penalties, underpayments, or tax-related losses.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "Cada Parte responderá pelos tributos, contribuições e encargos que incidirem sobre suas próprias atividades, receitas, empregados e patrimônio.",
+            "confirmedValue": "Each party for its own taxes"
+          },
+          {
+            "exampleText": "Cada Parte responderá por multa, autuação, perda de crédito e inconsistência documental diretamente decorrentes de ato, omissão ou classificação sob sua esfera de controle.",
+            "confirmedValue": "Shared / indemnity-based"
+          },
+          {
+            "exampleText": "Se uma autoridade exigir correção de procedimento tributário por fato imputável à Contratada, esta reembolsará custos, multas e juros comprovados.",
+            "confirmedValue": "Supplier broader responsibility"
+          }
+        ]
+      },
+      "category": "LegalAndComplianceCategory",
+      "dropdownOptions": [
+        {
+          "name": "Each party for its own taxes",
+          "description": "Each party is responsible only for its own taxes, filings, penalties, and tax compliance obligations."
+        },
+        {
+          "name": "Supplier broader responsibility",
+          "description": "The supplier or service provider assumes broader responsibility for tax losses, assessments, penalties, or failures affecting the transaction."
+        },
+        {
+          "name": "Customer broader responsibility",
+          "description": "The customer or buyer assumes broader responsibility for tax losses, assessments, penalties, or failures affecting the transaction."
+        },
+        {
+          "name": "Shared / indemnity-based",
+          "description": "The contract allocates tax liabilities through shared responsibility or reciprocal indemnity mechanics rather than a simple one-sided rule."
+        }
+      ]
+    },
+    {
+      "key": "C_Endereço",
+      "displayName": "Endereço",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Endereço",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Tipodaoperao",
+      "displayName": "Tipo da operação",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Tipo da operação",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Operaodecrdito",
+      "displayName": "Operação de crédito",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Operação de crédito",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Envolveoacessoadadosdeclientes",
+      "displayName": "Envolve o acesso a dados de clientes",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Envolve o acesso a dados de clientes",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Parceirocomercial",
+      "displayName": "Parceiro comercial",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Parceiro comercial",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_DAMORAEMULTA",
+      "displayName": "DA MORA E MULTA",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "DA MORA E MULTA",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Telefone",
+      "displayName": "Telefone",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Telefone",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Cidade",
+      "displayName": "Cidade",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Cidade",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Estado_UF",
+      "displayName": "Estado / UF",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Estado / UF",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Previsãodemulta_3f",
+      "displayName": "Previsão de multa?",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Previsão de multa?",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory",
+      "dropdownOptions": [
+        {
+          "name": "Sim, com multa",
+          "description": ""
+        },
+        {
+          "name": "Não, sem multa",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "C_NomedoCliente",
+      "displayName": "Nome do Cliente",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Nome do Cliente",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Dadosdeclientes",
+      "displayName": "Dados de clientes",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Dados de clientes",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Tipodeservio",
+      "displayName": "Tipo de serviço",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Tipo de serviço",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory",
+      "dropdownOptions": [
+        {
+          "name": "Ligação Nova",
+          "description": ""
+        },
+        {
+          "name": "Religação",
+          "description": ""
+        },
+        {
+          "name": "Troca de Titularidade",
+          "description": ""
+        },
+        {
+          "name": "Atualização de Carga",
+          "description": ""
+        },
+        {
+          "name": "esligamento Programado",
+          "description": ""
+        },
+        {
+          "name": "Serviço no Medidor",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "C_NomeContratada",
+      "displayName": "Nome Contratada",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Nome Contratada",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_NomeContratante",
+      "displayName": "Nome Contratante",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Nome Contratante",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Datadeinicio",
+      "displayName": "Data de inicio",
+      "fieldType": "DateTime",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Data de inicio",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Datatermino",
+      "displayName": "Data termino",
+      "fieldType": "DateTime",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Data termino",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_CondiçõesEspeciais",
+      "displayName": "Condições Especiais",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Condições Especiais",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Contratante",
+      "displayName": "Contratante",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Contratante",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Tipoderenovação",
+      "displayName": "Tipo de renovação",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Tipo de renovação",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory",
+      "dropdownOptions": [
+        {
+          "name": "Sem Renovação",
+          "description": ""
+        },
+        {
+          "name": "Renovação Automática",
+          "description": ""
+        },
+        {
+          "name": "Evergreen",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "C_Meses_tmr5kq",
+      "displayName": "Meses",
+      "fieldType": "Number",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Meses",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_PrazodePagamento",
+      "displayName": "Prazo de Pagamento",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Prazo de Pagamento",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_CláusulaDeResponsabilidade_q9SdqL",
+      "displayName": "Cláusula de Responsabilidade",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Cláusula de Responsabilidade",
+      "examples": {
+        "en": []
+      },
+      "category": "LegalAndComplianceCategory"
+    },
+    {
+      "key": "C_Duração_DqH8WF",
+      "displayName": "Duração",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Duração",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Nome_Z3gEBK",
+      "displayName": "Nome",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Nome",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Empresa_proveedorInvolucrado_IzOVCH",
+      "displayName": "Empresa/Proveedor Involucrado",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Empresa/Proveedor Involucrado",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_TítuloDelProyecto_servicio_oaIgRs",
+      "displayName": "Título del Proyecto/Servicio",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Título del Proyecto/Servicio",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Urgencia_4H7jbV",
+      "displayName": "Urgencia",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Urgencia",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory",
+      "dropdownOptions": [
+        {
+          "name": "10 dias",
+          "description": ""
+        },
+        {
+          "name": "30 dias",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "C_ValorTotal_clJpXi",
+      "displayName": "Valor Total",
+      "fieldType": "Number",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Valor Total",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_ImpostosLegados_UQmshT",
+      "displayName": "Impostos Legados",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Impostos Legados",
+      "examples": {
+        "en": []
+      },
+      "category": "PaymentCategory",
+      "dropdownOptions": [
+        {
+          "name": "PIS/CONFINS",
+          "description": ""
+        },
+        {
+          "name": "ISS",
+          "description": ""
+        },
+        {
+          "name": "ICMS",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "C_cep",
+      "displayName": "cep",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "cep",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Uf_ld0hrJ",
+      "displayName": "UF",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "UF",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Cnpj_xSNHKZ",
+      "displayName": "CNPJ",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "CNPJ",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_PrazoDeEntrega_B4uDny",
+      "displayName": "Prazo de Entrega",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Prazo de Entrega",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Correção_EZcFBV",
+      "displayName": "Correção",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Correção",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory",
+      "dropdownOptions": [
+        {
+          "name": "IPCA",
+          "description": ""
+        },
+        {
+          "name": "IGPM",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "C_FatorDeCorreção_Wx7wQ4",
+      "displayName": "Fator de correção",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Fator de correção",
+      "examples": {
+        "en": []
+      },
+      "category": "PaymentCategory"
+    },
+    {
+      "key": "C_AtividadePrincipaldaEmpresa",
+      "displayName": "Atividade Principal da Empresa",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Atividade Principal da Empresa",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_NúmeroTotaldeVidas",
+      "displayName": "Número Total de Vidas",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Número Total de Vidas",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_TipodeAdesão",
+      "displayName": "Tipo de Adesão",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Tipo de Adesão",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_CapitalSegurado",
+      "displayName": "Capital Segurado",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Capital Segurado",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_CoberturasAdicionais",
+      "displayName": "Coberturas Adicionais",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Coberturas Adicionais",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_EndereçoCompletodoImóvelSegurado",
+      "displayName": "Endereço Completo do Imóvel Segurado",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Endereço Completo do Imóvel Segurado",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Tipodaocupação",
+      "displayName": "Tipo da ocupação",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Tipo da ocupação",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Valordareconstrução",
+      "displayName": "Valor da reconstrução",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Valor da reconstrução",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Valordoconteudo",
+      "displayName": "Valor do conteudo",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Valor do conteudo",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Sistemasdeproteção",
+      "displayName": "Sistemas de proteção",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Sistemas de proteção",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_DataDeNascimento_dts4rJ",
+      "displayName": "Data de Nascimento",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Data de Nascimento",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Genero_eSIVUX",
+      "displayName": "Genero",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Genero",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Email_vQcJcg",
+      "displayName": "email",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "email",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_SituaçãoProfissional_4xrk0v",
+      "displayName": "Situação Profissional",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Situação Profissional",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_BandeiraCartão_aeqkBx",
+      "displayName": "Bandeira Cartão",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Bandeira Cartão",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_BenefícioCartão_mq0iw0",
+      "displayName": "Benefício Cartão",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Benefício Cartão",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_ExpressTaxesMentioned",
+      "displayName": "Tributos expressamente mencionados",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Extract the taxes expressly named in the contract, such as ISS, ICMS, PIS, Cofins, IPI, IBS, CBS, IOF or other Brazilian taxes. Return a comma-separated list.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "Cada Parte responderá pelos tributos, contribuições e encargos que incidirem sobre suas próprias atividades, receitas, empregados e patrimônio. Para a operação prevista neste instrumento, as Partes consideram aplicável o seguinte tratamento: ISS, PIS/COFINS, CSLL e IRRF quando aplicáveis.",
+            "confirmedValue": "ISS, PIS, Cofins, CSLL, IRRF"
+          },
+          {
+            "exampleText": "Cada Parte responderá pelos tributos, contribuições e encargos que incidirem sobre suas próprias atividades, receitas, empregados e patrimônio. Para a operação prevista neste instrumento, as Partes consideram aplicável o seguinte tratamento: ICMS, IPI, PIS/COFINS, frete e seguro incluídos no preço.",
+            "confirmedValue": "ICMS, IPI, PIS, Cofins"
+          },
+          {
+            "exampleText": "As menções a IBS, CBS, PIS, COFINS, ICMS e ISS devem ser lidas conforme a legislação aplicável a cada competência, sem fixação contratual de alíquota futura ou garantia de crédito tributário específico.",
+            "confirmedValue": "IBS, CBS, PIS, Cofins, ICMS, ISS"
+          }
+        ]
+      },
+      "category": "LegalAndComplianceCategory"
+    },
+    {
+      "key": "C_ContratoBase_Yu02y5",
+      "displayName": "Contrato Base",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Contrato Base",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_NúmeroOuReferênciaDoContratoBase_1Q8VJQ",
+      "displayName": "Número ou Referência do Contrato Base",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Número ou Referência do Contrato Base",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_DataDeAssinaturaDoContratoBase_1SSxEZ",
+      "displayName": "Data de Assinatura do Contrato Base",
+      "fieldType": "DateTime",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Data de Assinatura do Contrato Base",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Parte1_Nome_razãoSocial_FPSty4",
+      "displayName": "Parte 1 - Nome/Razão Social",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Parte 1 - Nome/Razão Social",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Parte1_Cnpj_cpf_7mkfoP",
+      "displayName": "Parte 1 - CNPJ/CPF",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Parte 1 - CNPJ/CPF",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Parte2_Nome_razãoSocial_gmrngw",
+      "displayName": "Parte 2 - Nome/Razão Social",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Parte 2 - Nome/Razão Social",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Parte2_Cnpj_cpf_xtBViq",
+      "displayName": "Parte 2 - CNPJ/CPF",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Parte 2 - CNPJ/CPF",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_DataDeInícioDaVigênciaDaRenovação_xRnTkV",
+      "displayName": "Data de Início da Vigência da Renovação",
+      "fieldType": "DateTime",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Data de Início da Vigência da Renovação",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_NovaDataDeTérminoDaRenovação_eB0EzC",
+      "displayName": "Nova Data de Término da Renovação",
+      "fieldType": "DateTime",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Nova Data de Término da Renovação",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_MetodologiaDePreço_tJxltt",
+      "displayName": "Metodologia de Preço",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Metodologia de Preço",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_CritérioDeRepasseDeTributos_7e3jDu",
+      "displayName": "Critério de Repasse de Tributos",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Critério de Repasse de Tributos",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_PeriodicidadeDeRevisão_Roy0jc",
+      "displayName": "Periodicidade de Revisão",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Periodicidade de Revisão",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Data_baseDaAnáliseTributária_HMQrOc",
+      "displayName": "Data-base da Análise Tributária",
+      "fieldType": "DateTime",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Data-base da Análise Tributária",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_PremissaEconômicaAdotada_xLL28x",
+      "displayName": "Premissa Econômica Adotada",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Premissa Econômica Adotada",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory",
+      "dropdownOptions": [
+        {
+          "name": "Preço líquido de tributos sobre consumo",
+          "description": ""
+        },
+        {
+          "name": "Preço bruto com tributos incluídos",
+          "description": ""
+        },
+        {
+          "name": "Neutralidade econômica a apurar em revisão",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "C_MarcoRegulatórioConsiderado_H38cIb",
+      "displayName": "Marco Regulatório Considerado",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Marco Regulatório Considerado",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_EventoDeRevisãoTributária_NtKjJN",
+      "displayName": "Evento de Revisão Tributária",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Evento de Revisão Tributária",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory",
+      "dropdownOptions": [
+        {
+          "name": "Início da transição da reforma tributária",
+          "description": ""
+        },
+        {
+          "name": "Mudança de alíquota",
+          "description": ""
+        },
+        {
+          "name": "Mudança de base de cálculo",
+          "description": ""
+        },
+        {
+          "name": "Mudança na apropriação de créditos",
+          "description": ""
+        },
+        {
+          "name": "Nova obrigação acessória",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "C_TratamentoEsperadoDeCréditosTributários_fs06xL",
+      "displayName": "Tratamento Esperado de Créditos Tributários",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Tratamento Esperado de Créditos Tributários",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory",
+      "dropdownOptions": [
+        {
+          "name": "Sem creditamento relevante",
+          "description": ""
+        },
+        {
+          "name": "Creditamento pelo adquirente/tomador",
+          "description": ""
+        },
+        {
+          "name": "Creditamento condicionado à documentação regular",
+          "description": ""
+        },
+        {
+          "name": "Creditamento sujeito a revisão entre as partes",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "C_PrazoParaSaneamentoDocumentalApósNotificação_28dias_29_txduvr",
+      "displayName": "Prazo para Saneamento Documental após Notificação (dias)",
+      "fieldType": "Number",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Prazo para Saneamento Documental após Notificação (dias)",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_MatrizDeAlocaçãoDeRiscoTributário_Oprvz7",
+      "displayName": "Matriz de Alocação de Risco Tributário",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Matriz de Alocação de Risco Tributário",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Produto_vCw26s",
+      "displayName": "Produto",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Produto",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory",
+      "dropdownOptions": [
+        {
+          "name": "Vida",
+          "description": ""
+        },
+        {
+          "name": "Previdência",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "C_Protocolo_KLiIc2",
+      "displayName": "Protocolo",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Protocolo",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Datasolicitacao_MHhfoR",
+      "displayName": "DataSolicitacao",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "DataSolicitacao",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Nomesegurado_4KaT39",
+      "displayName": "NomeSegurado",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "NomeSegurado",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Cpfsegurado_aQNf3S",
+      "displayName": "CpfSegurado",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "CpfSegurado",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Certificado_BJtQ8O",
+      "displayName": "Certificado",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Certificado",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Benef1_QbcUGY",
+      "displayName": "Benef1",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Benef1",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Benef2_arhugR",
+      "displayName": "Benef2",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Benef2",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Benef3_NOybDO",
+      "displayName": "Benef3",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Benef3",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Temmenor_3oFLul",
+      "displayName": "TemMenor",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": false,
+      "aiDefinition": "TemMenor",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory",
+      "dropdownOptions": [
+        {
+          "name": "Sim",
+          "description": ""
+        },
+        {
+          "name": "Não",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "C_Data_mr0PhU",
+      "displayName": "Data",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Data",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Menor_OVROze",
+      "displayName": "Menor",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Menor",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory",
+      "dropdownOptions": [
+        {
+          "name": "Sim",
+          "description": ""
+        },
+        {
+          "name": "Não",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "C_Produto_28pgbl_vgbl_29_B7INlw",
+      "displayName": "Produto (PGBL/VGBL)",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Produto (PGBL/VGBL)",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory",
+      "dropdownOptions": [
+        {
+          "name": "PGBL",
+          "description": ""
+        },
+        {
+          "name": "VGBL",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "C_Regime_5Quw9Y",
+      "displayName": "Regime",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Regime",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory",
+      "dropdownOptions": [
+        {
+          "name": "Regressivo",
+          "description": ""
+        },
+        {
+          "name": "Progressivo",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "C_Contribuicao_i2uVSP",
+      "displayName": "Contribuicao",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Contribuicao",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Cobertura_ZdfG8S",
+      "displayName": "Cobertura",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Cobertura",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory",
+      "dropdownOptions": [
+        {
+          "name": "Sim",
+          "description": ""
+        },
+        {
+          "name": "Não",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "C_Responsavellegal_5DGKGw",
+      "displayName": "ResponsavelLegal",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "ResponsavelLegal",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Númerodoseguro",
+      "displayName": "Número do seguro",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Número do seguro",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_NúmerodoSinistro",
+      "displayName": "Número do Sinistro",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Número do Sinistro",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Placadoveículo",
+      "displayName": "Placa do veículo",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Placa do veículo",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Chassidoveículo",
+      "displayName": "Chassi do veículo",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Chassi do veículo",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_ModelodoVeículo",
+      "displayName": "Modelo do Veículo",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Modelo do Veículo",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_DatadoSinistro",
+      "displayName": "Data do Sinistro",
+      "fieldType": "DateTime",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Data do Sinistro",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_TaxRebalancingClause",
+      "displayName": "Cláusula de reequilíbrio tributário",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Identify whether the agreement contains a clause allowing price rebalance or economic adjustment due to tax law changes, and classify it as automatic, negotiation-based, generic only, or none.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "Mudanças de carga tributária indireta poderão gerar reequilíbrio prospectivo quando houver prova do impacto líquido não recuperável na operação concreta.",
+            "confirmedValue": "By negotiation"
+          },
+          {
+            "exampleText": "Mudança legislativa que altere materialmente o custo da operação será discutida de boa-fé, sem suspensão automática das obrigações.",
+            "confirmedValue": "Generic only"
+          },
+          {
+            "exampleText": "Se a variação líquida positiva ou negativa superar 2% do preço da parcela afetada ou R$ 10.000,00 no período de 12 meses, o impacto poderá ser objeto de ajuste prospectivo. A Parte que solicitar o ajuste deverá apresentar memória de cálculo, norma aplicável, documentos fiscais, regime tributário, créditos considerados e medidas de mitigação.",
+            "confirmedValue": "By negotiation"
+          }
+        ]
+      },
+      "category": "FinancialCategory",
+      "dropdownOptions": [
+        {
+          "name": "Automatic",
+          "description": "The contract expressly provides for automatic price or payment adjustment when the tax burden changes."
+        },
+        {
+          "name": "By negotiation",
+          "description": "The contract provides that the parties must renegotiate or discuss adjustments if tax law changes affect costs."
+        },
+        {
+          "name": "Generic only",
+          "description": "The contract has a broad change-in-law or hardship clause, but no specific tax rebalance rule."
+        },
+        {
+          "name": "None",
+          "description": "The contract does not provide a relevant clause for tax rebalance or change in tax burden."
+        }
+      ]
+    },
+    {
+      "key": "C_FixedTaxRateMentioned",
+      "displayName": "Alíquota ou percentual tributário fixado",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Extract any fixed tax rate, percentage, or expressly stated tax burden in the contract text. If none is expressly stated, return None.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "Sobre o saldo devedor incidirão juros remuneratórios de 1,35% ao mês, capitalizados mensalmente, além de IOF e tarifas previstas no Anexo Financeiro.",
+            "confirmedValue": "1,35% ao mês; IOF"
+          },
+          {
+            "exampleText": "A comissão será de 8% da receita líquida efetivamente recebida pela Fontara nos primeiros 12 meses de cada cliente elegível. Serão excluídos tributos, estornos, chargebacks, descontos, reembolsos e valores de terceiros.",
+            "confirmedValue": "8% sobre a receita líquida; tributos excluídos da base"
+          },
+          {
+            "exampleText": "Se a variação líquida positiva ou negativa superar 2% do preço da parcela afetada ou R$ 10.000,00 no período de 12 meses, o impacto poderá ser objeto de ajuste prospectivo.",
+            "confirmedValue": "2% do preço da parcela afetada"
+          }
+        ]
+      },
+      "category": "FinancialCategory"
+    },
+    {
+      "key": "C_TaxIncreaseCostAllocation",
+      "displayName": "Repasse de aumento de carga tributária",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Determine who bears the economic cost if the effective tax burden on the transaction increases: supplier, customer, shared, or not clear.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "IBS, CBS e outros tributos que a lei determine destacar ou cobrar adicionalmente serão acrescidos ao documento fiscal, observadas retenções legais.",
+            "confirmedValue": "Customer absorbs"
+          },
+          {
+            "exampleText": "Quando uma condição comercial tiver sido expressamente definida como preço bruto, a Parte que a invocar deverá demonstrar a composição, a carga considerada e a base legal.",
+            "confirmedValue": "Supplier absorbs"
+          },
+          {
+            "exampleText": "Mudanças de carga tributária indireta poderão gerar reequilíbrio prospectivo quando houver prova do impacto líquido não recuperável na operação concreta.",
+            "confirmedValue": "Shared"
+          }
+        ]
+      },
+      "category": "FinancialCategory",
+      "dropdownOptions": [
+        {
+          "name": "Supplier absorbs",
+          "description": "The supplier or service provider must bear the increase in tax burden without increasing the contract price."
+        },
+        {
+          "name": "Customer absorbs",
+          "description": "The customer or buyer must pay additional amounts or accept price increases caused by higher taxes."
+        },
+        {
+          "name": "Shared",
+          "description": "The contract provides for partial allocation or negotiated sharing of the incremental tax burden."
+        },
+        {
+          "name": "Not clear",
+          "description": "The contract does not clearly state who bears the economic impact of an increased tax burden."
+        }
+      ]
+    },
+    {
+      "key": "C_TaxCreditBenefitAllocation",
+      "displayName": "Compartilhamento de ganho de crédito tributário",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Determine who keeps the economic benefit if the customer gains additional recoverable tax credits or if the transaction becomes more credit-efficient under Brazilian indirect tax reform.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "Salvo ajuste expresso, o benefício econômico de crédito tributário que o adquirente possa apropriar permanecerá com o adquirente e não reduzirá automaticamente o preço.",
+            "confirmedValue": "Customer keeps benefit"
+          },
+          {
+            "exampleText": "Eventual crédito tributário apropriável por uma Parte não reduz automaticamente o preço. O ajuste somente poderá ocorrer com memória de cálculo, base legal, prova do impacto líquido e demonstração de que não houve dupla captura do mesmo efeito por outro mecanismo econômico.",
+            "confirmedValue": "Not addressed"
+          },
+          {
+            "exampleText": "A simples oscilação de margem comercial, sem lastro documental ou sem relação direta com a operação contratada, não autoriza repasse unilateral. Da mesma forma, eventual ganho tributário ou logístico relevante deverá ser tratado com boa-fé, sem dupla captura do mesmo benefício por mecanismos distintos de reajuste.",
+            "confirmedValue": "Shared"
+          }
+        ]
+      },
+      "category": "FinancialCategory",
+      "dropdownOptions": [
+        {
+          "name": "Customer keeps benefit",
+          "description": "The customer retains the economic benefit of any additional tax credit or tax efficiency generated by the transaction."
+        },
+        {
+          "name": "Supplier keeps benefit",
+          "description": "The supplier retains the economic benefit and is not required to reduce the price or share the gain."
+        },
+        {
+          "name": "Shared",
+          "description": "The contract provides that the tax credit or tax efficiency benefit is shared between the parties."
+        },
+        {
+          "name": "Not addressed",
+          "description": "The contract does not address allocation of any additional recoverable tax credit or related tax benefit."
+        }
+      ]
+    },
+    {
+      "key": "C_CounterpartyTaxRegime",
+      "displayName": "Regime tributário da contraparte",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Identify the tax regime of the counterparty if expressly stated in the contract or registration section.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "Cada Parte informará, quando razoavelmente necessário, seu regime tributário aplicável, condição de contribuinte, enquadramento no regime regular ou simplificado e limitações relevantes à apropriação de créditos.",
+            "confirmedValue": "Not identified"
+          },
+          {
+            "exampleText": "A Parte responsável pela emissão fiscal deverá enquadrar a operação de acordo com sua natureza, código aplicável, local de execução, destinatário e regime tributário.",
+            "confirmedValue": "Not identified"
+          },
+          {
+            "exampleText": "Os serviços têm natureza eminentemente B2B e podem gerar discussão sobre creditabilidade do custo para a Fontara. As Partes reconhecem que eventual crédito tributário dependerá da legislação, do uso econômico dado ao serviço e do regime da prestadora, não sendo garantido pela Salix.",
+            "confirmedValue": "Not identified"
+          }
+        ]
+      },
+      "category": "LegalAndComplianceCategory",
+      "dropdownOptions": [
+        {
+          "name": "Simples Nacional",
+          "description": "The contract expressly states that the counterparty is under Brazil's Simples Nacional regime."
+        },
+        {
+          "name": "Lucro Presumido",
+          "description": "The contract expressly states that the counterparty is under the Lucro Presumido regime."
+        },
+        {
+          "name": "Lucro Real",
+          "description": "The contract expressly states that the counterparty is under the Lucro Real regime."
+        },
+        {
+          "name": "Not identified",
+          "description": "The counterparty's tax regime is not expressly stated in the contract."
+        }
+      ]
+    },
+    {
+      "key": "C_PrimaryTransactionNature",
+      "displayName": "Natureza principal da operação",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Classify the main nature of the transaction covered by the agreement.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "O presente instrumento tem por objeto disciplinar a relação jurídica entre as Partes para a execução de serviços continuados de backoffice financeiro, conferência operacional, saneamento de inconsistências, apoio à conciliação e suporte a rotinas de fechamento.",
+            "confirmedValue": "Service"
+          },
+          {
+            "exampleText": "A Fontara concede à Contratada licença limitada, não exclusiva, não transferível e válida durante a vigência para acessar o Fontara Atlas por meio de usuários autorizados.",
+            "confirmedValue": "SaaS / license"
+          },
+          {
+            "exampleText": "O presente instrumento tem por objeto disciplinar a relação jurídica entre as Partes para a execução de compra e venda mercantil de itens padronizados e fornecimento continuado mediante pedidos vinculados.",
+            "confirmedValue": "Goods"
+          }
+        ]
+      },
+      "category": "GeneralCategory",
+      "dropdownOptions": [
+        {
+          "name": "Service",
+          "description": "The main subject matter is the provision of services."
+        },
+        {
+          "name": "Goods",
+          "description": "The main subject matter is the sale or supply of goods."
+        },
+        {
+          "name": "SaaS / license",
+          "description": "The main subject matter is software access, license, or software-as-a-service."
+        },
+        {
+          "name": "Lease / rental",
+          "description": "The main subject matter is lease or rental of property, equipment, or similar assets."
+        },
+        {
+          "name": "Intermediation",
+          "description": "The main subject matter is brokerage, agency, marketplace, or commercial intermediation."
+        },
+        {
+          "name": "Financial service",
+          "description": "The main subject matter is financing, credit, collection, or another financial service."
+        },
+        {
+          "name": "Mixed",
+          "description": "The contract combines multiple relevant transaction types without a single clearly dominant one."
+        }
+      ]
+    },
+    {
+      "key": "C_PlaceOfSupplyRule",
+      "displayName": "Local de incidência ou destino da operação",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Extract the place of supply, destination location, service location rule, or contractual location criterion used to determine where the transaction is deemed to occur.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "Se a operação ocorrer em mais de um estabelecimento, município ou estado, a Parte contratante fornecerá informações de localização, uso, fruição e alocação necessárias à apuração.",
+            "confirmedValue": "Mais de um estabelecimento, município ou estado; depende de localização, uso, fruição e alocação"
+          },
+          {
+            "exampleText": "A Parte emitente deverá produzir documentação fiscal materialmente aderente à natureza econômica da operação, à classificação aplicável, ao local de destino ou fruição e às informações exigidas por lei.",
+            "confirmedValue": "Local de destino ou fruição"
+          },
+          {
+            "exampleText": "A documentação fiscal refletirá a natureza da prestação de serviços de atendimento e central de relacionamento. Caso a operação seja segmentada por estabelecimentos beneficiários da Fontara, esta fornecerá as informações necessárias à correta emissão fiscal.",
+            "confirmedValue": "Estabelecimentos beneficiários da Fontara"
+          }
+        ]
+      },
+      "category": "LegalAndComplianceCategory"
+    },
+    {
+      "key": "C_TaxIncentiveAssumedInPricing",
+      "displayName": "Benefício fiscal considerado no preço",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Identify whether the contract pricing assumes any tax incentive, exemption, reduced rate, presumed credit, ICMS or ISS benefit, or other fiscal benefit.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "O silêncio do contrato não será interpretado como absorção irrestrita de qualquer nova carga tributária nem como direito automático de repasse sem comprovação.",
+            "confirmedValue": "No"
+          },
+          {
+            "exampleText": "As Partes reconhecem que a reforma tributária pode alterar documentação, crédito, segregação de tributo, local de incidência e custo líquido da operação, motivo pelo qual a cooperação documental e o reequilíbrio prospectivo por impacto efetivamente comprovado são essenciais para a preservação econômica do contrato.",
+            "confirmedValue": "Not clear"
+          },
+          {
+            "exampleText": "Os preços representam a remuneração econômica da prestação ou do fornecimento, antes dos tributos indiretos destacados por imposição legal.",
+            "confirmedValue": "No"
+          }
+        ]
+      },
+      "category": "FinancialCategory",
+      "dropdownOptions": [
+        {
+          "name": "Yes",
+          "description": "The contract indicates that the negotiated price assumes a tax incentive, exemption, reduced rate, presumed credit, or similar fiscal benefit."
+        },
+        {
+          "name": "No",
+          "description": "The contract does not indicate that pricing depends on a tax incentive or fiscal benefit."
+        },
+        {
+          "name": "Not clear",
+          "description": "It is not clear whether pricing assumes a tax incentive or fiscal benefit."
+        }
+      ]
+    },
+    {
+      "key": "C_TaxDocumentAdaptationObligation",
+      "displayName": "Adequação documental fiscal",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Determine whether the contract requires the parties to adapt invoices, tax documents, reporting, or fiscal compliance processes to legal or system changes.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "A Parte fornecedora emitirá documento fiscal compatível com a operação, contendo os campos, códigos, bases, tributos e informações exigidos na competência. As Partes cooperarão para adequar NF-e, NFS-e, documentos eletrônicos, layouts e integrações aos novos requisitos.",
+            "confirmedValue": "Required"
+          },
+          {
+            "exampleText": "A Parte emitente deverá produzir documentação fiscal materialmente aderente à natureza econômica da operação, à classificação aplicável, ao local de destino ou fruição e às informações exigidas por lei. Se houver split payment ou segregação legal da parcela tributária, as Partes ajustarão seus procedimentos de cobrança, pagamento e conciliação para evitar duplicidade e preservar rastreabilidade.",
+            "confirmedValue": "Required"
+          },
+          {
+            "exampleText": "Licenciamento de conteúdo, serviços editoriais e treinamento poderão requerer documentação fiscal específica conforme a natureza econômica de cada parcela. As Partes cooperarão para emissão e escrituração adequadas.",
+            "confirmedValue": "Partially required"
+          }
+        ]
+      },
+      "category": "LegalAndComplianceCategory",
+      "dropdownOptions": [
+        {
+          "name": "Required",
+          "description": "The contract expressly requires adaptation of invoices, tax documents, fiscal reports, or tax compliance processes."
+        },
+        {
+          "name": "Partially required",
+          "description": "The contract contains a limited or partial obligation to adapt tax documents or fiscal procedures."
+        },
+        {
+          "name": "Not addressed",
+          "description": "The contract does not address adaptation of tax documents or fiscal compliance processes."
+        }
+      ]
+    },
+    {
+      "key": "C_Registrodoimóvel",
+      "displayName": "Registro do imóvel",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Registro do imóvel",
+      "examples": {
+        "en": []
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_CampoNovo",
+      "displayName": "Campo Novo",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Campo Novo",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_CWBruto",
+      "displayName": "CW Bruto",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Numero de controle CW do processo de compras/Ariba, exatamente como aparece no documento, incluindo variacoes de espacamento, hifen, barra ou colagem a outro numero. Nao normalizar. Retornar 'nao informado' se o documento nao contiver referencia a CW.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "CONTRATO MASTER DE PRESTACAO DE SERVICOS DE ATENDIMENTO E CALL CENTER\n\nCW2424\n\nContrato n. MASTER-FON-2016/001",
+            "confirmedValue": "CW2424"
+          },
+          {
+            "exampleText": "Vinculada ao Contrato Master n. MASTER-FON-2016/001\n\nCW-2424",
+            "confirmedValue": "CW-2424"
+          },
+          {
+            "exampleText": "Celula: AT-CAR | Central Cartoes\n\nCW/2424",
+            "confirmedValue": "CW/2424"
+          },
+          {
+            "exampleText": "Ref.: CW-2424 | Ariba PR-2017-00234",
+            "confirmedValue": "CW-2424"
+          },
+          {
+            "exampleText": "Nota: o presente documento nao possui numero CW associado ao processo de compras. O registro no Ariba sera concluido apos a assinatura, e o CW sera informado em comunicacao complementar. O processo de compras esta registrado sob a requisicao interna REQ-2018-04521.",
+            "confirmedValue": "nao informado"
+          }
+        ]
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_CWNormalizado",
+      "displayName": "CW Normalizado",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Numero de controle CW normalizado para o formato padrao CW-NNNN, independente de como aparece no texto original (CW2424, CW 2424, CW-2424, CW/2424 devem todos normalizar para o mesmo valor). Retornar 'nao informado' se o documento nao contiver CW.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "CW2424",
+            "confirmedValue": "CW-2424"
+          },
+          {
+            "exampleText": "CW/2424",
+            "confirmedValue": "CW-2424"
+          },
+          {
+            "exampleText": "CW 2424",
+            "confirmedValue": "CW-2424"
+          },
+          {
+            "exampleText": "Documento nao menciona nenhum numero CW em nenhuma pagina.",
+            "confirmedValue": "nao informado"
+          }
+        ]
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_PapelDocumental",
+      "displayName": "Papel Documental",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "O papel estrutural do documento na hierarquia contratual: master, PA, OS, aditivo especifico, aditivo transversal, anexo, certificado ou fora_da_hierarquia. Basear-se no conteudo e proposito do documento, nao apenas no titulo.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "CONTRATO MASTER DE PRESTACAO DE SERVICOS DE ATENDIMENTO E CALL CENTER... estabelecer as condicoes gerais para a prestacao, pela CONTRATADA, de servicos de atendimento ao cliente...",
+            "confirmedValue": "master"
+          },
+          {
+            "exampleText": "PROPOSTA DE ATENDIMENTO N. PA-001/2017... vinculada ao Contrato Master n. MASTER-FON-2016/001",
+            "confirmedValue": "PA"
+          },
+          {
+            "exampleText": "ORDEM DE SERVICO N. OS-CAR-001/2017... prestacao, pela CONTRATADA, de servicos de atendimento especializado para a Central de Cartoes",
+            "confirmedValue": "OS"
+          },
+          {
+            "exampleText": "PRIMEIRO ADITIVO CONTRATUAL a Ordem de Servico n. OS-CAR-001/2017... ampliacao do numero de posicoes de atendimento da celula AT-CAR",
+            "confirmedValue": "aditivo_especifico"
+          },
+          {
+            "exampleText": "ADITIVO DE REAJUSTE ANUAL... referente ao Contrato Master n. MASTER-FON-2016/001 e aos documentos complementares abaixo identificados... AT-CAR, AT-PF, AT-PJ",
+            "confirmedValue": "aditivo_transversal"
+          },
+          {
+            "exampleText": "ANEXO I - TABELA DE PRECOS E CONDICOES COMERCIAIS... Este Anexo integra a Proposta de Atendimento n. PA-001/2017",
+            "confirmedValue": "anexo"
+          },
+          {
+            "exampleText": "CERTIFICADO DE CONCLUSAO DE ASSINATURA - Docusign... Este certificado de conclusao e um registro de assinatura eletronica e NAO constitui instrumento contratual.",
+            "confirmedValue": "certificado"
+          }
+        ]
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_CelulaOperacional",
+      "displayName": "Celula Operacional",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Codigo da celula ou familia operacional a que o documento se refere, identificavel no titulo, corpo, tabela ou anexo. Retornar 'nao_identificada' quando nao houver evidencia suficiente.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "SERVICOS DE ATENDIMENTO A CLIENTES EMPRESAS - CELULA AT-PJ",
+            "confirmedValue": "AT-PJ"
+          },
+          {
+            "exampleText": "Celula: AT-CAR | Central Cartoes... prestacao, pela CONTRATADA, de servicos de atendimento especializado para a Central de Cartoes da Fontara Cartoes S.A.",
+            "confirmedValue": "AT-CAR"
+          },
+          {
+            "exampleText": "PRESTACAO DE SERVICOS DE ATENDIMENTO AO CLIENTE SEGMENTO VAREJO - PESSOA FISICA... celula operacional 'Atendimento Varejo' (codigo interno AT-PF)",
+            "confirmedValue": "AT-PF"
+          },
+          {
+            "exampleText": "SERVICOS DE ATENDIMENTO MULTICANAL VOZ, CHAT, E-MAIL E CANAIS DIGITAIS... denominado internamente 'Celula Multicanal' ou 'AT-MULTI'",
+            "confirmedValue": "AT-MULTI"
+          },
+          {
+            "exampleText": "CERTIFICADO DE CONCLUSAO DE ASSINATURA... registro de assinatura eletronica, sem mencao a nenhuma celula operacional especifica.",
+            "confirmedValue": "nao_identificada"
+          }
+        ]
+      },
+      "category": "GeneralCategory",
+      "dropdownOptions": [
+        {
+          "name": "AT-PJ",
+          "description": "Atendimento Empresas - clientes pessoa juridica"
+        },
+        {
+          "name": "AT-PF",
+          "description": "Atendimento Varejo - clientes pessoa fisica"
+        },
+        {
+          "name": "AT-CAR",
+          "description": "Central Cartoes"
+        },
+        {
+          "name": "AT-MULTI",
+          "description": "Multicanal - voz, chat, e-mail e canais digitais"
+        },
+        {
+          "name": "AT-SEG",
+          "description": "Central Seguros"
+        },
+        {
+          "name": "nao_identificada",
+          "description": "Celula nao identificavel no documento"
+        }
+      ]
+    },
+    {
+      "key": "C_PAOuServico",
+      "displayName": "PA ou Servico",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Numero ou identificador da Proposta de Atendimento (PA), produto ou servico ao qual o documento se refere ou esta vinculado. Retornar 'nao informado' quando ausente.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "PROPOSTA DE ATENDIMENTO N. PA-001/2017",
+            "confirmedValue": "PA-001/2017"
+          },
+          {
+            "exampleText": "Referente a Proposta de Atendimento PA-001/2017 e ao Contrato Master MASTER-FON-2016/001",
+            "confirmedValue": "PA-001/2017"
+          },
+          {
+            "exampleText": "PEDIDO OPERACIONAL N. PO-MULTI-001/2019",
+            "confirmedValue": "PO-MULTI-001/2019"
+          },
+          {
+            "exampleText": "CONTRATO MASTER... nao ha mencao a nenhuma PA especifica, apenas as condicoes gerais aplicaveis a futuras contratacoes.",
+            "confirmedValue": "nao informado"
+          }
+        ]
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_NomeDoFornecedor",
+      "displayName": "Nome do Fornecedor",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Razao social do fornecedor de servicos de call center (a CONTRATADA), como aparece na qualificacao das partes.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "CONTRATADA: VERTICE ATENDIMENTO INTEGRADO S.A., sociedade anonima de capital fechado, inscrita no CNPJ/MF sob o n. 12.345.678/0001-90",
+            "confirmedValue": "Vertice Atendimento Integrado S.A."
+          },
+          {
+            "exampleText": "VERTICE ATENDIMENTO INTEGRADO S.A. ('Vertice Atendimento')\nCNPJ: 12.345.678/0001-90",
+            "confirmedValue": "Vertice Atendimento Integrado S.A."
+          }
+        ]
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_CNPJDoFornecedor",
+      "displayName": "CNPJ do Fornecedor",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "CNPJ do fornecedor de servicos de call center (a CONTRATADA), no formato XX.XXX.XXX/XXXX-XX.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "inscrita no CNPJ/MF sob o n. 12.345.678/0001-90, com sede na Rua Funchal, n. 573",
+            "confirmedValue": "12.345.678/0001-90"
+          },
+          {
+            "exampleText": "VERTICE ATENDIMENTO INTEGRADO S.A.\nCNPJ: 12.345.678/0001-90",
+            "confirmedValue": "12.345.678/0001-90"
+          }
+        ]
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_NomeDaEntidadeContratante",
+      "displayName": "Nome da Entidade Contratante",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Razao social da entidade contratante (a CONTRATANTE), que pode ser a Fontara Financial S.A. ou outra entidade do grupo (Fontara Cartoes S.A., Fontara Seguros S.A., Fontara Servicos Corporativos Ltda.). Nao presumir que e sempre a mesma entidade.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "CONTRATANTE: FONTARA FINANCIAL S.A., sociedade anonima de capital aberto, inscrita no CNPJ/MF sob o n. 33.456.789/0001-01",
+            "confirmedValue": "Fontara Financial S.A."
+          },
+          {
+            "exampleText": "CONTRATANTE: FONTARA CARTOES S.A., pessoa juridica de direito privado, inscrita no CNPJ/MF sob o n. 33.456.789/0002-82",
+            "confirmedValue": "Fontara Cartoes S.A."
+          }
+        ]
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_CNPJDaContratante",
+      "displayName": "CNPJ da Contratante",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "CNPJ da entidade contratante (a CONTRATANTE), no formato XX.XXX.XXX/XXXX-XX. Pode diferir entre documentos da mesma familia de fornecedor, pois entidades diferentes do grupo Fontara possuem CNPJs distintos.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "FONTARA FINANCIAL S.A., inscrita no CNPJ/MF sob o n. 33.456.789/0001-01",
+            "confirmedValue": "33.456.789/0001-01"
+          },
+          {
+            "exampleText": "FONTARA CARTOES S.A., inscrita no CNPJ/MF sob o n. 33.456.789/0002-82",
+            "confirmedValue": "33.456.789/0002-82"
+          }
+        ]
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_ReferenciaAoPaiEstrutural",
+      "displayName": "Referencia ao Pai Estrutural",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Identificador do documento do qual este e estruturalmente dependente (seu pai direto na hierarquia), com base em referencia explicita no texto. Um documento tem no maximo um pai estrutural principal. Nao confundir com documentos apenas citados ou afetados. Retornar 'nao informado' quando nao houver referencia clara.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "PROPOSTA DE ATENDIMENTO N. PA-001/2017... CONSIDERANDO que as PARTES celebraram o Contrato Master de Prestacao de Servicos de Atendimento e Call Center n. MASTER-FON-2016/001, datado de 15 de marco de 2016",
+            "confirmedValue": "MASTER-FON-2016/001"
+          },
+          {
+            "exampleText": "PRIMEIRO ADITIVO CONTRATUAL a Ordem de Servico n. OS-CAR-001/2017",
+            "confirmedValue": "OS-CAR-001/2017"
+          },
+          {
+            "exampleText": "ANEXO I... Este Anexo integra a Proposta de Atendimento n. PA-001/2017 e a Ordem de Servico correspondente",
+            "confirmedValue": "PA-001/2017"
+          },
+          {
+            "exampleText": "CONTRATO MASTER DE PRESTACAO DE SERVICOS... documento raiz, sem qualquer referencia a documento anterior do qual dependa estruturalmente.",
+            "confirmedValue": "nao informado"
+          }
+        ]
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_DocumentosAfetados",
+      "displayName": "Documentos Afetados",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Lista de documentos ou OSs impactados diretamente por este instrumento, sem que isso os torne filhos estruturais dele (relevante especialmente para aditivos transversais). Extrair a partir de tabela, clausula ou consideracao explicita. Retornar 'nao aplicavel' quando o documento nao afeta outros.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "CONSIDERANDO que as seguintes Ordens de Servico e documentos complementares encontram-se vigentes e possuem data-base de reajuste no exercicio 2019: OS-CAR-001/2017 (AT-CAR); 1o Aditivo OS-CAR-001/2017 (AT-CAR Platinum); OS-PF-001/2017 (AT-PF); Anexo I - Tabela AT-PJ (AT-PJ)",
+            "confirmedValue": "OS-CAR-001/2017; 1o Aditivo OS-CAR-001/2017; OS-PF-001/2017; Anexo I - Tabela AT-PJ"
+          },
+          {
+            "exampleText": "Este Aditivo aplica-se as seguintes operacoes vigentes: Celula AT-PJ (OS vinculada a PA-001/2017); Celula AT-PF (OS-PF-001/2017); Celula AT-CAR (OS-CAR-001/2017 e seu Primeiro Aditivo); Celula AT-MULTI (PO-MULTI-001/2019)",
+            "confirmedValue": "OS-PF-001/2017; OS-CAR-001/2017; Primeiro Aditivo OS-CAR-001/2017; PO-MULTI-001/2019"
+          },
+          {
+            "exampleText": "PRIMEIRO ADITIVO CONTRATUAL a Ordem de Servico n. OS-CAR-001/2017... altera exclusivamente as posicoes de atendimento desta OS, sem mencionar impacto sobre qualquer outro documento.",
+            "confirmedValue": "nao aplicavel"
+          }
+        ]
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_EscopoDoAditivo",
+      "displayName": "Escopo do Aditivo",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Resumo objetivo do que o aditivo altera (ex.: ampliacao de posicoes, reajuste de precos, regime de contingencia). Aplicavel apenas a aditivos. Retornar 'nao aplicavel' para outros tipos documentais.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "O presente Aditivo tem por objeto a ampliacao do numero de posicoes de atendimento da celula AT-CAR (Central de Cartoes), em razao do crescimento da base de portadores de cartao... passando de 200 para 290 posicoes",
+            "confirmedValue": "ampliacao de posicoes de atendimento (200 para 290) na celula AT-CAR"
+          },
+          {
+            "exampleText": "As PARTES acordam a aplicacao do IPCA acumulado nos 12 meses imediatamente anteriores a cada data-base... reajuste de 4,66% para AT-CAR, 3,37% para AT-PF e 4,00% para AT-PJ",
+            "confirmedValue": "reajuste anual de precos por IPCA/negociacao, aplicavel a AT-CAR, AT-PF e AT-PJ"
+          },
+          {
+            "exampleText": "O presente Aditivo tem por objeto autorizar e regulamentar a prestacao de servicos de atendimento em regime de trabalho remoto (home office) para todas as celulas operacionais... pelo periodo da contingencia",
+            "confirmedValue": "autorizacao de regime de trabalho remoto durante contingencia COVID-19"
+          },
+          {
+            "exampleText": "CONTRATO MASTER DE PRESTACAO DE SERVICOS DE ATENDIMENTO E CALL CENTER, documento raiz que nao se caracteriza como aditivo.",
+            "confirmedValue": "nao aplicavel"
+          }
+        ]
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_EvidenciaDoRelacionamento",
+      "displayName": "Evidencia do Relacionamento",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Trecho literal do documento que sustenta a referencia ao pai estrutural ou aos documentos afetados, permitindo auditoria humana da relacao identificada.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "CONSIDERANDO que as PARTES celebraram o Contrato Master de Prestacao de Servicos de Atendimento e Call Center n. MASTER-FON-2016/001, datado de 15 de marco de 2016",
+            "confirmedValue": "CONSIDERANDO que as PARTES celebraram o Contrato Master de Prestacao de Servicos de Atendimento e Call Center n. MASTER-FON-2016/001, datado de 15 de marco de 2016"
+          },
+          {
+            "exampleText": "1.2. Este Aditivo aplica-se as seguintes operacoes vigentes: a) Celula AT-PJ (Atendimento Empresas) - OS vinculada a PA-001/2017",
+            "confirmedValue": "1.2. Este Aditivo aplica-se as seguintes operacoes vigentes: a) Celula AT-PJ (Atendimento Empresas) - OS vinculada a PA-001/2017"
+          }
+        ]
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_NivelDeConfianca",
+      "displayName": "Nivel de Confianca",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Nivel de confianca da relacao estrutural identificada (pai ou documentos afetados), com base na forca da evidencia textual encontrada.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "CONSIDERANDO que as PARTES celebraram o Contrato Master de Prestacao de Servicos de Atendimento e Call Center n. MASTER-FON-2016/001, datado de 15 de marco de 2016",
+            "confirmedValue": "explicit"
+          },
+          {
+            "exampleText": "CERTIFICADO DE CONCLUSAO DE ASSINATURA... nenhuma mencao a contrato master, PA ou OS de origem, apenas ao envelope de assinatura.",
+            "confirmedValue": "not_found"
+          }
+        ]
+      },
+      "category": "GeneralCategory",
+      "dropdownOptions": [
+        {
+          "name": "explicit",
+          "description": "Documento cita claramente a relacao"
+        },
+        {
+          "name": "strong_inference",
+          "description": "Varios sinais coincidem, sem citacao explicita"
+        },
+        {
+          "name": "weak_inference",
+          "description": "Sinais parciais ou indiretos"
+        },
+        {
+          "name": "conflict",
+          "description": "Evidencias contraditorias entre trechos do documento"
+        },
+        {
+          "name": "not_found",
+          "description": "Nenhuma evidencia suficiente para inferir relacao"
+        }
+      ]
+    },
+    {
+      "key": "C_RequestDescription",
+      "displayName": "Request Description",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Request Description",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Nomedorepresentante",
+      "displayName": "Nome do representante",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Nome do representante",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_TipodaOpera",
+      "displayName": "Tipo da Opera",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Tipo da Opera",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory",
+      "dropdownOptions": [
+        {
+          "name": "Capital de giro",
+          "description": ""
+        },
+        {
+          "name": "Financiamento",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "C_CustomerContactEmail",
+      "displayName": "Customer Contact Email",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Customer Contact Email",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_CustomerContactFullName",
+      "displayName": "Customer Contact Full Name",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Customer Contact Full Name",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_CustomerAccountName",
+      "displayName": "Customer Account Name",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Customer Account Name",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_RequestorEmail",
+      "displayName": "Requestor Email",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Requestor Email",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_RequestorName",
+      "displayName": "Requestor Name",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Requestor Name",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_CustomerBillingAddress",
+      "displayName": "Customer Billing Address",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Customer Billing Address",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Teste_44ltrP",
+      "displayName": "Teste",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Teste",
+      "examples": {
+        "en": []
+      },
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "C_Valortotal_S90XJP",
+      "displayName": "Valor total",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Valor total",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_IDdocontratooriginal_jKRLLF",
+      "displayName": "ID do contrato original",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "ID do contrato original",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_tst_hzdX2a",
+      "displayName": "tst",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "tst",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Ewtwe_YsAkD1",
+      "displayName": "ewtwe",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "1",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Textolivreagente_IDoNGm",
+      "displayName": "Texto livre agente",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Texto livre agente",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Nome2_Br1LNx",
+      "displayName": "Nome 2",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Nome 2",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Email2_Dz7xmu",
+      "displayName": "Email 2",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Email 2",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Nome3_zDR751",
+      "displayName": "Nome 3",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Nome 3",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Email3_9drnQe",
+      "displayName": "Email 3",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Email 3",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_MultaporAtraso_oS9xv6",
+      "displayName": "Multa por Atraso",
+      "fieldType": "Number",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Multa por Atraso",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_LimitedeAumento_ETvTm7",
+      "displayName": "Limite de Aumento",
+      "fieldType": "Number",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Limite de Aumento",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Correção_gpZwGJ",
+      "displayName": "Correção",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Correção",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory",
+      "dropdownOptions": [
+        {
+          "name": "IPCA",
+          "description": ""
+        },
+        {
+          "name": "IGPM",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "C_PrazodePagamento_28dias_29_pm5Xed",
+      "displayName": "Prazo de Pagamento (dias)",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Prazo de Pagamento (dias)",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory",
+      "dropdownOptions": [
+        {
+          "name": "15",
+          "description": ""
+        },
+        {
+          "name": "30",
+          "description": ""
+        },
+        {
+          "name": "45",
+          "description": ""
+        },
+        {
+          "name": "60",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "C_EmaildoFornecedor",
+      "displayName": "Email do Fornecedor",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Email do Fornecedor",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_ResponsáveldoFornecedor",
+      "displayName": "Responsável do Fornecedor",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Responsável do Fornecedor",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Fornecedor",
+      "displayName": "Fornecedor",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Fornecedor",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_ResponsabilidadeMutua",
+      "displayName": "Responsabilidade Mutua",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Responsabilidade Mutua",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_ResponsabilidadePadrão",
+      "displayName": "Responsabilidade Padrão",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Responsabilidade Padrão",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_ContratanteÚnicaResponsável",
+      "displayName": "Contratante Única Responsável",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Contratante Única Responsável",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_ClausuladeResponsabilidade",
+      "displayName": "Clausula de Responsabilidade",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Clausula de Responsabilidade",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory",
+      "dropdownOptions": [
+        {
+          "name": "Responsabilidade Padrão",
+          "description": ""
+        },
+        {
+          "name": "Responsabilidade Mútua",
+          "description": ""
+        },
+        {
+          "name": "Responsabilidade da Contratante",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "C_Duracão",
+      "displayName": "Duracão",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Duracão",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory",
+      "dropdownOptions": [
+        {
+          "name": "12",
+          "description": ""
+        },
+        {
+          "name": "24",
+          "description": ""
+        },
+        {
+          "name": "36",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "C_JustificativadaUrgencia",
+      "displayName": "Justificativa da Urgencia",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Justificativa da Urgencia",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    },
+    {
+      "key": "C_Urgente_3f",
+      "displayName": "Urgente?",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Urgente?",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory",
+      "dropdownOptions": [
+        {
+          "name": "Sim",
+          "description": ""
+        },
+        {
+          "name": "Não",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "C_Beneficiarios_Kw4z5K",
+      "displayName": "Beneficiarios",
+      "fieldType": "String",
+      "customExtractionEnabled": false,
+      "aiDefinition": "Nome",
+      "examples": {
+        "en": []
+      },
+      "category": "OtherCategory"
+    }
+  ]
+}

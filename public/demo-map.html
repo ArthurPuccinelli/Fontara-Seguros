@@ -311,6 +311,16 @@ td.mono { font-family: var(--f-mono); font-size: 12px; white-space: nowrap; }
       <div class="flow"><span class="tag post">Docusign MCP</span><span class="arrow">→</span><span class="tag post">Agreement Manager · IA</span></div>
       <ul class="show"><li>“Quais contratos vencem nos próximos 90 dias?”</li><li>“Quais contratos da Laticínios Serra Encantada existem e qual o valor total?”</li></ul>
     </article>
+    <article class="demo">
+      <div class="demo-head"><span class="id">D3</span><div><h3>Gestão de Procurações</h3><p class="where">Agreement Desk → pedido “Procuração”</p></div></div>
+      <div class="flow"><span class="tag form">Agreement Desk</span><span class="arrow">→</span><span class="tag api">Matriz de alçadas (lookup)</span><span class="arrow">→</span><span class="tag doc">Modelo de documento</span><span class="arrow">→</span><span class="tag sign">2 diretores + IDV</span><span class="arrow">→</span><span class="tag post">Agreement Manager · Insights</span></div>
+      <ul class="show"><li>Painel “Gestão de Procurações e Poderes” no Insights: vencimentos e procurações por empresa, tipo e regional.</li><li>“O jurídico atualiza a planilha, não o workflow”: 192 regras numa etapa.</li><li>Iris: “quais procurações bancárias do Sudeste vencem em 90 dias?”</li></ul>
+    </article>
+    <article class="demo">
+      <div class="demo-head"><span class="id">D4</span><div><h3>Verificação de Poderes</h3><p class="where">Agreement Desk → pedido “Assinatura com poderes”</p></div></div>
+      <div class="flow"><span class="tag form">Pedido + documento</span><span class="arrow">→</span><span class="tag api">Agente Verificador de Poderes</span><span class="arrow">→</span><span class="tag post">Mensagem no pedido</span><span class="arrow">→</span><span class="tag sign">Envio manual</span></div>
+      <ul class="show"><li>O agente lê o anexo, identifica o poder, busca a procuração vigente e diz quem assina, com fundamento e alertas.</li><li>Casos: câmbio coberto por procurador; CCB acima do limite (diretoria + Conselho); procuração vencendo em 9 dias; poder inexistente; formulário com o tipo errado.</li><li>Documentos de teste em <code>docs/demos/assets/poderes/documentos/</code>.</li></ul>
+    </article>
   </div>
 </section>
 

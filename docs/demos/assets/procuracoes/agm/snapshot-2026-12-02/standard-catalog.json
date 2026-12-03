@@ -1,0 +1,2374 @@
+{
+  "accountName": "Fontara Financial ",
+  "accountId": "ec21792a-93fd-42e6-b819-8ae005bf5023",
+  "environment": "demo",
+  "catalogCreatedAt": "2026-12-02T17:53:15.017Z",
+  "standardAgreementTypes": [
+    {
+      "key": "ConsultingDocumentData",
+      "displayName": "Consulting Agreement",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Annual Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "CreditCardDocumentData",
+      "displayName": "Credit Card Agreement",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Initial Term Length",
+          "Jurisdiction",
+          "Payment Terms",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "Nacionalidade",
+          "Estado civil",
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "CPF ou CNPJ",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Endereço",
+          "Telefone",
+          "Cidade",
+          "cep",
+          "Data de Nascimento",
+          "Genero",
+          "email",
+          "Situação Profissional",
+          "Bandeira Cartão",
+          "Benefício Cartão"
+        ]
+      }
+    },
+    {
+      "key": "EngagementLetterDocumentData",
+      "displayName": "Engagement Letter",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Annual Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "FranchiseDocumentData",
+      "displayName": "Franchise Agreement",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Initial Term Length",
+          "Jurisdiction",
+          "Payment Terms",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Tipo de serviço"
+        ]
+      }
+    },
+    {
+      "key": "InvestmentAccountDocumentData",
+      "displayName": "Investment Account Agreement",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Initial Term Length",
+          "Jurisdiction",
+          "Payment Terms",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "JointVentureDocumentData",
+      "displayName": "Joint Venture Agreement",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Initial Term Length",
+          "Jurisdiction",
+          "Payment Terms",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "LetterOfIntentDocumentData",
+      "displayName": "Letter of Intent",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Total Contract Value",
+          "Jurisdiction",
+          "Payment Terms",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "LoanDocumentData",
+      "displayName": "Loan",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Annual Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "CPF",
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "CPF ou CNPJ",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Endereço",
+          "Tipo da operação",
+          "Operação de crédito",
+          "DA MORA E MULTA",
+          "Telefone",
+          "Cidade",
+          "Estado / UF",
+          "Previsão de multa?",
+          "Nome do Cliente"
+        ]
+      }
+    },
+    {
+      "key": "MarketingDocumentData",
+      "displayName": "Marketing",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "MsaDocumentData",
+      "displayName": "Master Service Agreement",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Annual Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "Nome do vendedor",
+          "Nacionalidade",
+          "Estado civil",
+          "Profissão",
+          "RG",
+          "CPF",
+          "Nome do Comprador",
+          "Estado civil comprador",
+          "Estado civil comprador lista",
+          "Matricula do imóvel",
+          "Forma de pagamento",
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "CPF ou CNPJ",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Endereço"
+        ]
+      }
+    },
+    {
+      "key": "MemorandumOfUnderstandingDocumentData",
+      "displayName": "Memorandum Of Understanding",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Jurisdiction",
+          "Payment Terms",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "NdaDocumentData",
+      "displayName": "Non-Disclosure Agreement",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "NDA Type",
+          "Confidentiality Duration",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Dados de clientes"
+        ]
+      }
+    },
+    {
+      "key": "OrderFormDocumentData",
+      "displayName": "Order Form",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Annual Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "PartnershipDocumentData",
+      "displayName": "Partnership Agreement",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Annual Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "ProposalDocumentData",
+      "displayName": "Proposal",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Total Contract Value",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "CPF ou CNPJ",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Endereço Completo do Imóvel Segurado",
+          "Tipo da ocupação",
+          "Valor da reconstrução",
+          "Valor do conteudo",
+          "Sistemas de proteção"
+        ]
+      }
+    },
+    {
+      "key": "PurchaseDocumentData",
+      "displayName": "Purchase Agreement",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Initial Term Length",
+          "Jurisdiction",
+          "Payment Terms",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "CPF",
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "CPF ou CNPJ",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Tipo da operação",
+          "Operação de crédito",
+          "Envolve o acesso a dados de clientes",
+          "Parceiro comercial"
+        ]
+      }
+    },
+    {
+      "key": "PurchaseOrderDocumentData",
+      "displayName": "Purchase Order",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Annual Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "Matricula do imóvel",
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "QuoteDocumentData",
+      "displayName": "Quote",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Total Contract Value",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "SlaDocumentData",
+      "displayName": "Service Level Agreement",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Annual Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "CPF ou CNPJ",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "ServicesAgreementDocumentData",
+      "displayName": "Services Agreement",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Annual Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "RG",
+          "CPF",
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "CPF ou CNPJ",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Endereço",
+          "Cidade",
+          "Nome Contratada",
+          "Condições Especiais",
+          "Contratante",
+          "Tipo de renovação",
+          "Meses",
+          "Prazo de Pagamento",
+          "Cláusula de Responsabilidade",
+          "Duração",
+          "Nome",
+          "Empresa/Proveedor Involucrado",
+          "Título del Proyecto/Servicio",
+          "Urgencia",
+          "Valor Total",
+          "Impostos Legados",
+          "cep",
+          "UF",
+          "CNPJ",
+          "Prazo de Entrega",
+          "Correção",
+          "Fator de correção"
+        ]
+      }
+    },
+    {
+      "key": "SowDocumentData",
+      "displayName": "Statement Of Work",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Annual Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "StockPurchaseDocumentData",
+      "displayName": "Stock Purchase Agreement",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Tributos expressamente mencionados"
+        ]
+      }
+    },
+    {
+      "key": "SubscriptionDocumentData",
+      "displayName": "Subscription",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Annual Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "DistributionDocumentData",
+      "displayName": "Supply / Distribution",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Annual Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "WealthManagementDocumentData",
+      "displayName": "Wealth Management Agreement",
+      "category": "BusinessServices",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Initial Term Length",
+          "Jurisdiction",
+          "Payment Terms",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "ContractorDocumentData",
+      "displayName": "Acordo de prestador de serviços",
+      "category": "HumanResources",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Annual Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Hire Date",
+          "Signed Date",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "CPF ou CNPJ",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Nome Contratada",
+          "Nome Contratante",
+          "Data de inicio",
+          "Data termino",
+          "Condições Especiais"
+        ]
+      }
+    },
+    {
+      "key": "CIIANCADocumentData",
+      "displayName": "CIIANCA",
+      "category": "HumanResources",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Jurisdiction",
+          "Payment Terms",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Signed Date",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "EmploymentSeparationDocumentData",
+      "displayName": "Employment Separation Agreement",
+      "category": "HumanResources",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Annual Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Signed Date",
+          "Termination Date",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "I9FormDocumentData",
+      "displayName": "I-9 Form",
+      "category": "HumanResources",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Jurisdiction",
+          "Payment Terms",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "OfferLetterDocumentData",
+      "displayName": "Offer Letter",
+      "category": "HumanResources",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Jurisdiction",
+          "Payment Terms",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Hire Date",
+          "Signed Date",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "AddendumDocumentData",
+      "displayName": "Addendum",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Total Contract Value",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "CPF",
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Contrato Base",
+          "Número ou Referência do Contrato Base",
+          "Data de Assinatura do Contrato Base",
+          "Parte 1 - Nome/Razão Social",
+          "Parte 1 - CNPJ/CPF",
+          "Parte 2 - Nome/Razão Social",
+          "Parte 2 - CNPJ/CPF",
+          "Data de Início da Vigência da Renovação",
+          "Nova Data de Término da Renovação",
+          "Metodologia de Preço",
+          "Critério de Repasse de Tributos",
+          "Periodicidade de Revisão",
+          "Data-base da Análise Tributária",
+          "Premissa Econômica Adotada",
+          "Marco Regulatório Considerado",
+          "Evento de Revisão Tributária",
+          "Tratamento Esperado de Créditos Tributários",
+          "Prazo para Saneamento Documental após Notificação (dias)",
+          "Matriz de Alocação de Risco Tributário"
+        ]
+      }
+    },
+    {
+      "key": "AmendmentDocumentData",
+      "displayName": "Amendment",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Total Contract Value",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "AppendixDocumentData",
+      "displayName": "Appendix",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Total Contract Value",
+          "Initial Term Length",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "ApplicationDocumentData",
+      "displayName": "Application",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "AttachmentDocumentData",
+      "displayName": "Attachment",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Total Contract Value",
+          "Initial Term Length",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "CertificateDocumentData",
+      "displayName": "Certificate",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "CertificateOfInsuranceDocumentData",
+      "displayName": "Certificate Of Insurance",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Produto",
+          "Protocolo",
+          "DataSolicitacao",
+          "NomeSegurado",
+          "CpfSegurado",
+          "Certificado",
+          "Benef1",
+          "Benef2",
+          "Benef3",
+          "TemMenor"
+        ]
+      }
+    },
+    {
+      "key": "ChangeOrderDocumentData",
+      "displayName": "Change Order",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "EventDocumentData",
+      "displayName": "Event",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "ExhibitDocumentData",
+      "displayName": "Exhibit",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Total Contract Value",
+          "Initial Term Length",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "FeeDocumentData",
+      "displayName": "Fee",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Total Contract Value",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "FormDocumentData",
+      "displayName": "Form",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "HandbookDocumentData",
+      "displayName": "Handbook",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "IntellectualPropertyAssignmentDocumentData",
+      "displayName": "Intellectual Property Assignment Agreement",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Initial Term Length",
+          "Jurisdiction",
+          "Payment Terms",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "InvoiceDocumentData",
+      "displayName": "Invoice",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Total Contract Value",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "LeaseDocumentData",
+      "displayName": "Lease",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Annual Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "LicenseDocumentData",
+      "displayName": "License",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Annual Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "OtherDocumentData",
+      "displayName": "Miscellaneous",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Annual Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "CPF ou CNPJ",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Endereço",
+          "Telefone",
+          "Cidade",
+          "Estado / UF",
+          "Nome Contratante",
+          "cep",
+          "Atividade Principal da Empresa",
+          "Número Total de Vidas",
+          "Tipo de Adesão",
+          "Capital Segurado",
+          "Coberturas Adicionais"
+        ]
+      }
+    },
+    {
+      "key": "NoticeDocumentData",
+      "displayName": "Notice",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "PlanDocumentData",
+      "displayName": "Plan",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "PolicyDocumentData",
+      "displayName": "Policy",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "PrivacySecurityDocumentData",
+      "displayName": "Privacy and Security",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "PublishingDocumentData",
+      "displayName": "Publishing Agreement",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Initial Term Length",
+          "Jurisdiction",
+          "Payment Terms",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "ReleaseWaiverDocumentData",
+      "displayName": "Release/Waiver",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "ConfirmationOfRenewalDocumentData",
+      "displayName": "Renewal",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Annual Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "ReportDocumentData",
+      "displayName": "Report",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "RetainerDocumentData",
+      "displayName": "Retainer",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Annual Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "SummaryDocumentData",
+      "displayName": "Summary",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "SupplementalDocumentData",
+      "displayName": "Supplemental Document",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Total Contract Value",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "CPF",
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário",
+          "Nome",
+          "Protocolo",
+          "Data",
+          "Menor",
+          "Produto (PGBL/VGBL)",
+          "Regime",
+          "Contribuicao",
+          "Cobertura",
+          "ResponsavelLegal"
+        ]
+      }
+    },
+    {
+      "key": "TerminationDocumentData",
+      "displayName": "Termination",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    },
+    {
+      "key": "TermsAndConditionsDocumentData",
+      "displayName": "Terms and Conditions",
+      "category": "Miscellaneous",
+      "fields": {
+        "defaultStandardFields": [
+          "Governing Law",
+          "Initial Term Length",
+          "Assignment",
+          "Jurisdiction",
+          "Payment Terms",
+          "Late Payment Fee",
+          "Price Cap Increase %",
+          "Limitation of Liability Cap",
+          "Renewal",
+          "Termination for Cause - Notice Period",
+          "Termination for Convenience - Notice Period",
+          "Title",
+          "Execution Date",
+          "Effective Date",
+          "Expiration Date",
+          "Original File Name",
+          "File Name",
+          "Status",
+          "Line of Business",
+          "Parties"
+        ],
+        "additionalStandardFields": [],
+        "customFields": [
+          "IPCA",
+          "Índice de Reajuste Financeiro",
+          "Tipo de preço contratado",
+          "Responsabilidade por passivo tributário"
+        ]
+      }
+    }
+  ],
+  "fields": [
+    {
+      "key": "GoverningLaw",
+      "displayName": "Governing Law",
+      "fieldType": "String",
+      "category": "LegalAndComplianceCategory"
+    },
+    {
+      "key": "TotalValue",
+      "displayName": "Total Contract Value",
+      "fieldType": "String",
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "AnnualValue",
+      "displayName": "Annual Contract Value",
+      "fieldType": "String",
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "Term",
+      "displayName": "Initial Term Length",
+      "fieldType": "String",
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "Assignment",
+      "displayName": "Assignment",
+      "fieldType": "String",
+      "category": "LegalAndComplianceCategory"
+    },
+    {
+      "key": "Jurisdiction",
+      "displayName": "Jurisdiction",
+      "fieldType": "String",
+      "category": "LegalAndComplianceCategory"
+    },
+    {
+      "key": "PaymentTerms",
+      "displayName": "Payment Terms",
+      "fieldType": "Dropdown",
+      "category": "PaymentCategory",
+      "dropdownOptions": [
+        {
+          "name": "Under 7 days",
+          "description": ""
+        },
+        {
+          "name": "7 days",
+          "description": ""
+        },
+        {
+          "name": "15 days",
+          "description": ""
+        },
+        {
+          "name": "30 days",
+          "description": ""
+        },
+        {
+          "name": "45 days",
+          "description": ""
+        },
+        {
+          "name": "60 days",
+          "description": ""
+        },
+        {
+          "name": "90 days",
+          "description": ""
+        },
+        {
+          "name": "> 90 days",
+          "description": ""
+        },
+        {
+          "name": "On Receipt",
+          "description": ""
+        },
+        {
+          "name": "Other",
+          "description": ""
+        },
+        {
+          "name": "Silent",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "LatePaymentFee",
+      "displayName": "Late Payment Fee",
+      "fieldType": "String",
+      "category": "PaymentCategory"
+    },
+    {
+      "key": "PriceCap",
+      "displayName": "Price Cap Increase %",
+      "fieldType": "Number",
+      "category": "PaymentCategory"
+    },
+    {
+      "key": "LiabilityCap",
+      "displayName": "Limitation of Liability Cap",
+      "fieldType": "String",
+      "category": "PaymentCategory"
+    },
+    {
+      "key": "Renewal",
+      "displayName": "Renewal",
+      "fieldType": "String",
+      "category": "RenewalCategory"
+    },
+    {
+      "key": "ForCauseTermination",
+      "displayName": "Termination for Cause - Notice Period",
+      "fieldType": "String",
+      "category": "TerminationCategory"
+    },
+    {
+      "key": "ForConvenienceTermination",
+      "displayName": "Termination for Convenience - Notice Period",
+      "fieldType": "String",
+      "category": "TerminationCategory"
+    },
+    {
+      "key": "Title",
+      "displayName": "Title",
+      "fieldType": "String",
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "ExecutionDate",
+      "displayName": "Execution Date",
+      "fieldType": "DateTime",
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "EffectiveDate",
+      "displayName": "Effective Date",
+      "fieldType": "DateTime",
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "ExpirationDate",
+      "displayName": "Expiration Date",
+      "fieldType": "DateTime",
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "com.docusign.platform@1",
+      "displayName": "Original File Name",
+      "fieldType": "String",
+      "category": "GeneralCategory"
+    },
+    {
+      "key": "AgreementActivationState",
+      "displayName": "Status",
+      "fieldType": "Dropdown",
+      "category": "GeneralCategory",
+      "dropdownOptions": [
+        {
+          "name": "Active",
+          "description": ""
+        },
+        {
+          "name": "Inactive",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "LineOfBusiness",
+      "displayName": "Line of Business",
+      "fieldType": "Dropdown",
+      "category": "GeneralCategory",
+      "dropdownOptions": [
+        {
+          "name": "Human Resources",
+          "description": ""
+        },
+        {
+          "name": "Sales",
+          "description": ""
+        },
+        {
+          "name": "Procurement",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "NdaType",
+      "displayName": "NDA Type",
+      "fieldType": "Dropdown",
+      "category": "GeneralCategory",
+      "dropdownOptions": [
+        {
+          "name": "One Way",
+          "description": ""
+        },
+        {
+          "name": "Mutual",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "key": "ConfidentialityObligationPeriod",
+      "displayName": "Confidentiality Duration",
+      "fieldType": "String",
+      "category": "LegalAndComplianceCategory"
+    },
+    {
+      "key": "HireDate",
+      "displayName": "Hire Date",
+      "fieldType": "DateTime",
+      "category": "HumanResourcesCategory"
+    },
+    {
+      "key": "SignedDate",
+      "displayName": "Signed Date",
+      "fieldType": "DateTime",
+      "category": "HumanResourcesCategory"
+    },
+    {
+      "key": "TerminationDate",
+      "displayName": "Termination Date",
+      "fieldType": "DateTime",
+      "category": "HumanResourcesCategory"
+    }
+  ]
+}

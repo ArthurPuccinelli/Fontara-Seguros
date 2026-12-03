@@ -93,6 +93,24 @@ const steps = [
     href: '/demo-map',
     cta: 'Ver no mapa',
   },
+  {
+    code: 'D3',
+    title: 'Gestão de procurações (Agreement Desk)',
+    dor: 'Procurações pedidas por e-mail, consulta manual ao estatuto para saber quem assina e vencimentos numa planilha.',
+    mostrar: 'Fora do portal: pedido "Procuração" no Agreement Desk → matriz de alçadas (lookup table) escolhe os 2 diretores → modelo de documento com os poderes certos → assinatura com IDV → Agreement Manager com campos extraídos e painel de vencimentos no Insights.',
+    produto: 'Agreement Desk + Workflow Builder + Modelos de documentos + Agreement Manager + Insights',
+    href: '/demo-map',
+    cta: 'Ver no mapa',
+  },
+  {
+    code: 'D4',
+    title: 'Verificação de poderes com agente de IA',
+    dor: 'Chega um documento de terceiros e ninguém sabe ao certo quem tem poderes para assinar pela empresa.',
+    mostrar: 'Fora do portal: pedido "Assinatura com poderes" com o documento anexado → agente próprio lê o documento, identifica o poder, busca a procuração vigente e posta no pedido quem assina, com fundamento e alertas → o analista envia.',
+    produto: 'Agreement Desk + Agent Studio + Workflow Builder + Agreement Manager',
+    href: '/demo-map',
+    cta: 'Ver no mapa',
+  },
 ]
 
 export const metadata = { title: 'Roteiro da demo — Fontara Seguros', robots: { index: false, follow: false } }

@@ -1,0 +1,455 @@
+{
+  "version": "1.0.0",
+  "defaultLocale": "en",
+  "namespace": "com.fontarafinancial.procuracoes@1.0.0",
+  "standardAgreementTypes": [],
+  "customAgreementTypes": [
+    {
+      "key": "C_ProcuracaoCorporativa",
+      "displayName": "Procuração Corporativa",
+      "aiDefinition": "Instrumento particular de procuração (mandato) pelo qual uma empresa do grupo Fontara (Fontara Seguros S.A., Fontara Financial S.A. ou Fontara Capital DTVM Ltda.), representada por dois diretores, nomeia uma pessoa física (Outorgado) como procuradora com poderes específicos (judicial, administrativa, bancária, regulatória, sinistros e salvados, comercial, câmbio e crédito ou mercado de capitais), limite de alçada e vigência com data de término. Título \"INSTRUMENTO PARTICULAR DE PROCURAÇÃO\" e um QUADRO-RESUMO na primeira página. Os 8 tipos possíveis (rótulo \"Tipo de procuração\"): Judicial, Administrativa, Bancária, Regulatória, Sinistros e salvados, Comercial e corretagem, Câmbio e crédito, Mercado de capitais. Continua sendo uma procuração mesmo quando os poderes autorizam assinar contratos de câmbio, cédulas de crédito bancário, fianças, cessões fiduciárias, contratos de distribuição ou votar em assembleias: NÃO classificar como contrato de câmbio, empréstimo, garantia ou distribuição. Sinônimos: procuração, instrumento de mandato, power of attorney. Não classificar como procuração um substabelecimento isolado nem um termo de revogação.",
+      "category": "OtherDocuments",
+      "customExtractionEnabled": true,
+      "fields": {
+        "additionalStandardFields": [
+          "Effective Date",
+          "Expiration Date"
+        ],
+        "customFields": [
+          "Procuração – Número",
+          "Procuração – Pedido Agreement Desk",
+          "Procuração – Empresa outorgante",
+          "Procuração – CNPJ da outorgante",
+          "Procuração – Tipo",
+          "Procuração – Outorgado",
+          "Procuração – CPF do outorgado",
+          "Procuração – Cargo do outorgado",
+          "Procuração – Regional",
+          "Procuração – Limite de alçada (R$)",
+          "Procuração – Substabelecimento",
+          "Procuração – Diretores outorgantes",
+          "Procuração – Base estatutária",
+          "NumeroProcuracao",
+          "RazaoSocial",
+          "NumeroPedido",
+          "CnpjOutorgante",
+          "TipoProcuracao",
+          "OutorgadoNome",
+          "OutorgadoCpf",
+          "OutorgadoCargo",
+          "Regional",
+          "LimiteValor",
+          "InicioVigencia",
+          "TerminoVigencia",
+          "Substabelecimento",
+          "Outorgante1Nome",
+          "Outorgante2Nome",
+          "BaseEstatutaria",
+          "SedeOutorgante",
+          "Finalidade",
+          "PrazoMaxMeses",
+          "DataEmissao",
+          "SubstabelecimentoTexto"
+        ]
+      },
+      "docs": [
+        "Procuracao_PRC-2026-0100_Seguros_judicial.docx",
+        "Procuracao_PRC-2026-0101_Capital_judicial.docx",
+        "Procuracao_PRC-2026-0102_Seguros_bancaria.docx",
+        "Procuracao_PRC-2026-0103_Financial_regulatoria.docx",
+        "Procuracao_PRC-2026-0104_Capital_regulatoria.docx",
+        "Procuracao_PRC-2026-0105_Seguros_sinistros.docx",
+        "Procuracao_PRC-2026-0106_Financial_administrativa.docx",
+        "Procuracao_PRC-2026-0107_Financial_judicial.docx",
+        "Procuracao_PRC-2026-0108_Capital_administrativa.docx",
+        "Procuracao_PRC-2026-0109_Capital_mercado.docx"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "key": "C_ProcNumero",
+      "displayName": "Procuração – Número",
+      "category": "GeneralCategory",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Número de controle da procuração no formato PRC-AAAA-NNNN, que aparece no quadro-resumo ao lado do rótulo 'Nº da Procuração' e no subtítulo do documento. Retornar exatamente como escrito.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "QUADRO-RESUMO\nNº da Procuração | PRC-2026-0100",
+            "confirmedValue": "PRC-2026-0100"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nNº da Procuração | PRC-2026-0101",
+            "confirmedValue": "PRC-2026-0101"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nNº da Procuração | PRC-2026-0102",
+            "confirmedValue": "PRC-2026-0102"
+          }
+        ]
+      }
+    },
+    {
+      "key": "C_ProcPedidoDesk",
+      "displayName": "Procuração – Pedido Agreement Desk",
+      "category": "GeneralCategory",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Identificador do pedido no Agreement Desk (formato REQ-NNNN), ao lado do rótulo 'Nº do pedido (Agreement Desk)' no quadro-resumo. Retornar 'nao informado' se não houver.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "QUADRO-RESUMO\nNº do pedido (Agreement Desk) | REQ-0200",
+            "confirmedValue": "REQ-0200"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nNº do pedido (Agreement Desk) | REQ-0201",
+            "confirmedValue": "REQ-0201"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nNº do pedido (Agreement Desk) | REQ-0202",
+            "confirmedValue": "REQ-0202"
+          }
+        ]
+      }
+    },
+    {
+      "key": "C_ProcEmpresaOutorgante",
+      "displayName": "Procuração – Empresa outorgante",
+      "category": "GeneralCategory",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Razão social da pessoa jurídica que outorga os poderes (a 'Outorgante'), ao lado do rótulo 'Empresa outorgante' no quadro-resumo e no início da cláusula 1. OUTORGANTE.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "QUADRO-RESUMO\nEmpresa outorgante | Fontara Seguros S.A.",
+            "confirmedValue": "Fontara Seguros S.A."
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nEmpresa outorgante | Fontara Capital DTVM Ltda.",
+            "confirmedValue": "Fontara Capital DTVM Ltda."
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nEmpresa outorgante | Fontara Seguros S.A.",
+            "confirmedValue": "Fontara Seguros S.A."
+          }
+        ]
+      },
+      "dropdownOptions": [
+        {
+          "name": "Fontara Seguros S.A."
+        },
+        {
+          "name": "Fontara Financial S.A."
+        },
+        {
+          "name": "Fontara Capital DTVM Ltda."
+        }
+      ]
+    },
+    {
+      "key": "C_ProcCnpjOutorgante",
+      "displayName": "Procuração – CNPJ da outorgante",
+      "category": "GeneralCategory",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "CNPJ da empresa outorgante no formato NN.NNN.NNN/NNNN-NN, ao lado do rótulo 'CNPJ da outorgante' no quadro-resumo. Não confundir com o CPF do outorgado.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "QUADRO-RESUMO\nCNPJ da outorgante | 40.871.235/0001-73",
+            "confirmedValue": "40.871.235/0001-73"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nCNPJ da outorgante | 51.203.947/0001-30",
+            "confirmedValue": "51.203.947/0001-30"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nCNPJ da outorgante | 40.871.235/0001-73",
+            "confirmedValue": "40.871.235/0001-73"
+          }
+        ]
+      }
+    },
+    {
+      "key": "C_ProcTipo",
+      "displayName": "Procuração – Tipo",
+      "category": "GeneralCategory",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Categoria de poderes conferidos, ao lado do rótulo 'Tipo de procuração' no quadro-resumo; também é o título em negrito do parágrafo de poderes na cláusula 3 (ex.: 'Procuração Bancária.').",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "QUADRO-RESUMO\nTipo de procuração | Judicial",
+            "confirmedValue": "Judicial"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nTipo de procuração | Judicial",
+            "confirmedValue": "Judicial"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nTipo de procuração | Bancária",
+            "confirmedValue": "Bancária"
+          }
+        ]
+      },
+      "dropdownOptions": [
+        {
+          "name": "Judicial"
+        },
+        {
+          "name": "Administrativa"
+        },
+        {
+          "name": "Bancária"
+        },
+        {
+          "name": "Regulatória"
+        },
+        {
+          "name": "Sinistros e salvados"
+        },
+        {
+          "name": "Comercial e corretagem"
+        },
+        {
+          "name": "Câmbio e crédito"
+        },
+        {
+          "name": "Mercado de capitais"
+        }
+      ]
+    },
+    {
+      "key": "C_ProcOutorgado",
+      "displayName": "Procuração – Outorgado",
+      "category": "GeneralCategory",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Nome completo da pessoa física que recebe os poderes (o 'Outorgado'), ao lado do rótulo 'Outorgado' no quadro-resumo e no início da cláusula 2. OUTORGADO. Não confundir com os diretores outorgantes.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "QUADRO-RESUMO\nOutorgado | Beatriz Moraes Antunes",
+            "confirmedValue": "Beatriz Moraes Antunes"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nOutorgado | Carlos Eduardo Pacheco",
+            "confirmedValue": "Carlos Eduardo Pacheco"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nOutorgado | Daniela Ribeiro Fontes",
+            "confirmedValue": "Daniela Ribeiro Fontes"
+          }
+        ]
+      }
+    },
+    {
+      "key": "C_ProcCpfOutorgado",
+      "displayName": "Procuração – CPF do outorgado",
+      "category": "GeneralCategory",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "CPF do outorgado no formato NNN.NNN.NNN-NN, ao lado do rótulo 'CPF do outorgado' no quadro-resumo.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "QUADRO-RESUMO\nCPF do outorgado | 218.902.461-74",
+            "confirmedValue": "218.902.461-74"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nCPF do outorgado | 112.336.038-33",
+            "confirmedValue": "112.336.038-33"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nCPF do outorgado | 325.727.008-91",
+            "confirmedValue": "325.727.008-91"
+          }
+        ]
+      }
+    },
+    {
+      "key": "C_ProcCargoOutorgado",
+      "displayName": "Procuração – Cargo do outorgado",
+      "category": "GeneralCategory",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Cargo ou qualificação profissional do outorgado (ex.: 'Gerente de Tesouraria', 'Advogada, inscrita na OAB/SP sob o nº ...'), ao lado do rótulo 'Cargo / qualificação do outorgado' no quadro-resumo.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "QUADRO-RESUMO\nCargo / qualificação do outorgado | Advogada, inscrita na OAB/SP sob o nº 312.448",
+            "confirmedValue": "Advogada, inscrita na OAB/SP sob o nº 312.448"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nCargo / qualificação do outorgado | Gerente de Tesouraria",
+            "confirmedValue": "Gerente de Tesouraria"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nCargo / qualificação do outorgado | Coordenadora de Sinistros Auto",
+            "confirmedValue": "Coordenadora de Sinistros Auto"
+          }
+        ]
+      }
+    },
+    {
+      "key": "C_ProcRegional",
+      "displayName": "Procuração – Regional",
+      "category": "GeneralCategory",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Regional em que o outorgado está lotado, ao lado do rótulo 'Regional' no quadro-resumo.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "QUADRO-RESUMO\nRegional | Sudeste",
+            "confirmedValue": "Sudeste"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nRegional | Sul",
+            "confirmedValue": "Sul"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nRegional | Nordeste",
+            "confirmedValue": "Nordeste"
+          }
+        ]
+      },
+      "dropdownOptions": [
+        {
+          "name": "Sudeste"
+        },
+        {
+          "name": "Sul"
+        },
+        {
+          "name": "Nordeste"
+        },
+        {
+          "name": "Centro-Oeste/Norte"
+        }
+      ]
+    },
+    {
+      "key": "C_ProcLimiteAlcada",
+      "displayName": "Procuração – Limite de alçada (R$)",
+      "category": "GeneralCategory",
+      "fieldType": "Number",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Valor máximo, em reais, por ato ou operação, ao lado do rótulo 'Limite de alçada' no quadro-resumo e na cláusula 4. Retornar apenas o número (ex.: 'R$ 5.000.000,00' -> 5000000).",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "QUADRO-RESUMO\nLimite de alçada | R$ 500.000,00",
+            "confirmedValue": "500000"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nLimite de alçada | R$ 5.000.000,00",
+            "confirmedValue": "5000000"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nLimite de alçada | R$ 50.000.000,00",
+            "confirmedValue": "50000000"
+          }
+        ]
+      }
+    },
+    {
+      "key": "C_ProcSubstabelecimento",
+      "displayName": "Procuração – Substabelecimento",
+      "category": "GeneralCategory",
+      "fieldType": "Dropdown",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Se o outorgado pode substabelecer os poderes, ao lado do rótulo 'Substabelecimento' no quadro-resumo e na cláusula 5.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "QUADRO-RESUMO\nSubstabelecimento | Permitido com reserva",
+            "confirmedValue": "Permitido com reserva"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nSubstabelecimento | Permitido com reserva",
+            "confirmedValue": "Permitido com reserva"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nSubstabelecimento | Vedado",
+            "confirmedValue": "Vedado"
+          }
+        ]
+      },
+      "dropdownOptions": [
+        {
+          "name": "Permitido com reserva"
+        },
+        {
+          "name": "Vedado"
+        }
+      ]
+    },
+    {
+      "key": "C_ProcDiretores",
+      "displayName": "Procuração – Diretores outorgantes",
+      "category": "GeneralCategory",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Nomes dos dois diretores que assinam pela outorgante, ao lado do rótulo 'Diretores outorgantes' no quadro-resumo, no formato 'Nome 1 e Nome 2'.",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "QUADRO-RESUMO\nDiretores outorgantes | Marina Couto Rezende e Fernanda Lima Queiroz",
+            "confirmedValue": "Marina Couto Rezende e Fernanda Lima Queiroz"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nDiretores outorgantes | Sérgio Lacerda Brito e Juliana Freitas Mota",
+            "confirmedValue": "Sérgio Lacerda Brito e Juliana Freitas Mota"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nDiretores outorgantes | Ricardo Almeida Prado e Helena Barros Fontes",
+            "confirmedValue": "Ricardo Almeida Prado e Helena Barros Fontes"
+          }
+        ]
+      }
+    },
+    {
+      "key": "C_ProcBaseEstatutaria",
+      "displayName": "Procuração – Base estatutária",
+      "category": "GeneralCategory",
+      "fieldType": "String",
+      "customExtractionEnabled": true,
+      "aiDefinition": "Dispositivo do Estatuto ou Contrato Social que autoriza a outorga, ao lado do rótulo 'Base estatutária' no quadro-resumo (ex.: 'Art. 21, §2º, alínea \"b\" do Estatuto Social').",
+      "examples": {
+        "en": [
+          {
+            "exampleText": "QUADRO-RESUMO\nBase estatutária | Art. 21, §2º, alínea \"a\" do Estatuto Social",
+            "confirmedValue": "Art. 21, §2º, alínea \"a\" do Estatuto Social"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nBase estatutária | Art. 21, §2º, alínea \"b\" do Contrato Social",
+            "confirmedValue": "Art. 21, §2º, alínea \"b\" do Contrato Social"
+          },
+          {
+            "exampleText": "QUADRO-RESUMO\nBase estatutária | Art. 21, §3º (depende de aprovação do Conselho de Administração) do Estatuto Social",
+            "confirmedValue": "Art. 21, §3º (depende de aprovação do Conselho de Administração) do Estatuto Social"
+          }
+        ]
+      }
+    }
+  ],
+  "metadata": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-03T00:00:00Z",
+    "version": "1.0.0",
+    "author": "Fontara demo",
+    "description": "Demo D3 Gestão de Procurações: tipo e extrações customizadas (somente adições).",
+    "tags": [
+      "fontara",
+      "procuracoes",
+      "demo-d3"
+    ],
+    "lastManifestHash": ""
+  }
+}
