@@ -1,0 +1,23 @@
+Para: fontara-financial@mail31.demo.docusign.net
+Assunto: Novo contrato - Limpeza e conservação CD Cajamar - BID-2026-118
+
+Olá, time do Jurídico,
+
+Concluímos o BID-2026-118 (limpeza e conservação do CD Cajamar) e precisamos do contrato com o fornecedor vencedor, no nosso modelo padrão.
+
+- Fornecedor: Limpa Bem Serviços de Facilities Ltda.
+- CNPJ: 23.456.789/0001-12
+- Representante: Carla Mendes (carla.mendes@limpabem.example)
+- Categoria: Facilities
+- Objeto: limpeza, conservação e jardinagem, com 6 postos de segunda a sábado
+- Unidade: Centro de Distribuição Cajamar/SP
+- Valor total: R$ 280.800,00 (12 meses)
+- Pagamento: mensal, 30 dias após o aceite da nota fiscal
+- Reajuste: IPCA anual
+- Vigência: 01/01/2027 a 31/12/2027
+
+A proposta vencedora segue anexa. Se puderem, preciso assinado até o dia 20.
+
+Obrigado,
+Renata Alves
+Compras Indiretos - Fontara

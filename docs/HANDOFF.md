@@ -7,9 +7,10 @@
 >    - [`demos/icatu-adesao-branding.md`](demos/icatu-adesao-branding.md): Termo de Adesão, âncoras, cláusulas e branding por parceiro.
 >    - [`demos/gestao-procuracoes.md`](demos/gestao-procuracoes.md): D3, emissão de procurações pelo Agreement Desk (fora do portal).
 >    - [`demos/verificacao-poderes.md`](demos/verificacao-poderes.md): D4, verificação de poderes com agente próprio (fora do portal).
+>    - [`demos/compras-indiretos.md`](demos/compras-indiretos.md): Compras Indiretos, novo contrato pedido por e-mail → agentes → aprovação → minuta padrão (fora do portal, sem código de demo).
 > 3. [`../public/demo-map.html`](../public/demo-map.html): mapa da demo para o apresentador, publicado em `/demo-map`.
 >
-> Última atualização: **03/12/2026**.
+> Última atualização: **03/12/2026** (noite: Compras Indiretos).
 >
 > Guia de uso de todas as demos (o que faz, passo a passo, o que falar): doc compartilhável https://claude.ai/artifact/45HY5J8bPZQRWj22Ju6ufP
 
@@ -118,6 +119,9 @@
 | Brand "Fontara Seguros" | `d7892dc7-b525-4633-a1c7-7d119eccb93a` | criada 02/12, com logo (V5) |
 | Modelo de documento "Fontara - Termo de Adesão Previdência" | `6b2b5927-3326-4f48-bfcd-32c9ee48841d` | publicado 02/12 (V5) |
 | Modelo de envelope "Fontara - Termo de Adesao Previdencia (portal)" | `4555f2f2-ee91-40ad-a9a8-ab88a056d031` | criado 02/12 (V5) |
+| Workflow "Fontara Financial - Requisições por Email" | `d2b3df0d-7885-437c-8547-e42cd5a0f427` | 03/12: **publicado** com 22 etapas (2 agentes, aprovações por alçada, minuta padrão, checagem de e-mail antes da assinatura). Testado: REQ-0113 (envelope enviado), REQ-0114 (Outro), REQ-0115 (Jurídico). Ver `demos/compras-indiretos.md` |
+| Agentes "Fontara Triagem Compras" / "Fontara Dados Contrato" | Agent Studio | publicados 03/12 (Compras Indiretos); máx. 5 saídas por agente; dados incompletos não bloqueiam |
+| Modelo de documento "Fontara – Contrato Compras Indiretos (minuta padrão)" | `cb21ee58-379f-4c21-a8fd-a5ac0af0f484` | publicado 03/12. O v1 `7e6e68e8` (13 campos) não é usado e pode ser apagado |
 
 Limpo em 17/11: o rascunho do workflow "Fluxo de Proposta de Adesão por API", os templates "TESTE docgen api" e os envelopes de teste. Não há workflow em rascunho nosso.
 
@@ -129,6 +133,8 @@ Limpo em 17/11: o rascunho do workflow "Fluxo de Proposta de Adesão por API", o
 
 - [ ] **D4:** publicar o workflow `97dd2307` com a etapa "Send Message from a Request" (a caixa de declaração é do usuário) e refazer o teste do caso 5; depois os casos 3, 1 e 2.
 - [ ] **D3:** teste ponta a ponta (3 casos) e `ds agm test --run` quando a extração da PRC-0111 e da PRC-0106 terminar.
+
+- [ ] **Compras Indiretos:** workflow publicado e testado (REQ-0113/0114/0115). Falta: assinar o envelope do REQ-0113 (status "Assinado") e testar os e-mails 04 (incompleto, modelo Fontara) e 02 (acima de R$ 1 mi). Opcional: apagar o modelo de documento v1 `7e6e68e8`, subir `assets/compras/existente/` no Agreement Manager (alerta de duplicidade).
 
 **Opcional (decidir se vale):**
 - [ ] Mapear os campos do modelo de documento `92a21226` (PF) e criar o PJ, para mostrar a biblioteca Modelos de documentos também no V1. Hoje o V1 usa template eSignature e funciona. Se decidir que não vale, o `92a21226` pode ser apagado.
